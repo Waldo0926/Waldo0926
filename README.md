@@ -56,13 +56,13 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 <p align="center">
   <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/en/monash-hub.svg?v=3" width="47%" alt="Monash Hub" /></a>
-  <a href="https://github.com/Waldo0926/SecureView"><img src="./assets/profile-cards/en/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
+  <a href="https://github.com/jsonrar/fyp-secure-file-platform"><img src="./assets/profile-cards/en/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/en/monash-study-kit.svg?v=5" width="47%" alt="Monash Study Kit" /></a>
   <a href="https://github.com/Waldo0926/edge-fleet-ops-automation"><img src="./assets/profile-cards/en/edge-fleet.svg?v=3" width="47%" alt="Edge Fleet Ops Automation" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/en/attendance-helper.svg?v=1" width="47%" alt="Monash Attendance Helper" /></a>
-  <a href="https://github.com/Waldo0926/mumguide-wechat-bot"><img src="./assets/profile-cards/en/mumguide-wechat-bot.svg?v=1" width="47%" alt="MUMGuide WeChat Bot" /></a>
+  <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/en/mumguide-wechat-bot.svg?v=1" width="47%" alt="MUMGuide WeChat Bot" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-tools-docs"><img src="./assets/profile-cards/en/monash-tools-docs.svg?v=1" width="47%" alt="Monash Student Tools docs" /></a>
 </p>
@@ -70,11 +70,11 @@ I write about the engineering decisions and the things that went wrong on my **[
 For the full feature lists, screenshots, installation steps and tests, open each repository:
 
 - **[Monash Hub](https://monashhub.secureview.tech)** — look up Monash units, plan a degree, calculate WAM/GPA, check key dates and Malaysia tuition fees, and read official guides with the source next to each answer ([code](https://github.com/Waldo0926/monash-hub)).
-- **[SecureView](https://github.com/Waldo0926/SecureView)** — encrypted file sharing, integrity and audit trails, built with our four-person FYP team ([website](https://secureview.tech)).
+- **[SecureView](https://github.com/jsonrar/fyp-secure-file-platform)** — encrypted file sharing, integrity and audit trails, built with our four-person FYP team ([website](https://secureview.tech)).
 - **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)** — 1.15.0 on PyPI: your AI app reads your own Moodle and Ed, from deadlines and marking feedback to full-text search and whole-unit exports, and `monash semester` prints a private week view it can also write out as an `.ics` file. School mail and attendance are optional and ask before anything is written ([guide](https://docs.secureview.tech/study-kit/)).
 - **[Edge Fleet Ops Automation](https://github.com/Waldo0926/edge-fleet-ops-automation)** — sanitized reconstruction of Linux fleet health checks and alerts.
 - **[Attendance Helper](https://github.com/Waldo0926/monash-attendance-reminder)** — Chrome extension that finds attendance codes; the student confirms any submission. On the [Chrome Web Store](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd).
-- **[MUMGuide WeChat Bot](https://github.com/Waldo0926/mumguide-wechat-bot)** — Chinese Q&A with links to sources and a quote-checking fallback.
+- **[MUMGuide WeChat Bot](https://github.com/Waldo0926/wechat-bot)** — Chinese Q&A with links to sources and a quote-checking fallback.
 - **[Monash Student Tools docs](https://docs.secureview.tech)** — install and usage guides for these tools in English and Chinese, written so a student can hand the page to their AI and have it set up ([code](https://github.com/Waldo0926/monash-tools-docs)).
 
 **[Read the blog](https://blog.secureview.tech)** · **[Browse the full project archive](https://blog.secureview.tech/projects/)** · **[Tool guides](https://docs.secureview.tech)** · **[Service status](https://waldo0926.github.io/uptime/)**
@@ -91,7 +91,7 @@ For the full feature lists, screenshots, installation steps and tests, open each
 | --- | --- |
 | [ed-web](https://github.com/Waldo0926/ed-web) | A privacy-first, client-side web app for fetching, organising, searching, and summarising Ed Discussion course forums. |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | Public demo of my exchange tracker on synthetic data ([live demo](https://waldo0926.github.io/monash-abroad-tracker-demo/)). The private system has crawled ~164 programs daily since August 2026, honouring `robots.txt`, with field-level change detection, a frozen previous-round comparison and hand-verified QS rankings. |
-| [quotegate](https://github.com/Waldo0926/quotegate) | A small Python library on PyPI with no dependencies: a language model may answer only with sentences quoted from your passages, and each quote is checked in code before it is sent. Pulled out of the WeChat bot. |
+| [quotegate](https://github.com/Waldo0926/quotegate) | A small Python library on PyPI with no dependencies: a language model may answer only with sentences quoted from your passages, and each quote is checked in code before it is sent. Pulled out of the [WeChat bot](https://github.com/Waldo0926/wechat-bot). |
 
 #### Software Systems, Networking & Infrastructure
 

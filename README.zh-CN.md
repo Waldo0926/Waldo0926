@@ -56,13 +56,13 @@
 
 <p align="center">
   <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/zh/monash-hub.svg?v=3" width="47%" alt="Monash Hub" /></a>
-  <a href="https://github.com/Waldo0926/SecureView"><img src="./assets/profile-cards/zh/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
+  <a href="https://github.com/jsonrar/fyp-secure-file-platform"><img src="./assets/profile-cards/zh/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/zh/monash-study-kit.svg?v=5" width="47%" alt="Monash Study Kit" /></a>
   <a href="https://github.com/Waldo0926/edge-fleet-ops-automation"><img src="./assets/profile-cards/zh/edge-fleet.svg?v=3" width="47%" alt="Edge Fleet Ops Automation" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/zh/attendance-helper.svg?v=1" width="47%" alt="Monash Attendance Helper" /></a>
-  <a href="https://github.com/Waldo0926/mumguide-wechat-bot"><img src="./assets/profile-cards/zh/mumguide-wechat-bot.svg?v=1" width="47%" alt="MUMGuide WeChat Bot" /></a>
+  <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/zh/mumguide-wechat-bot.svg?v=1" width="47%" alt="MUMGuide WeChat Bot" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-tools-docs"><img src="./assets/profile-cards/zh/monash-tools-docs.svg?v=1" width="47%" alt="学生工具指南" /></a>
 </p>
@@ -70,11 +70,11 @@
 想看详细功能、截图、安装和测试，直接打开对应的项目仓库：
 
 - **[Monash Hub](https://monashhub.secureview.tech)** — 查课程、排学位计划、算 WAM/GPA，还有重要日期、马来西亚学费和带出处的官方资料（[代码](https://github.com/Waldo0926/monash-hub)）
-- **[SecureView](https://github.com/Waldo0926/SecureView)** — 我们四人毕业设计的加密文件分享平台（[网站](https://secureview.tech)）
+- **[SecureView](https://github.com/jsonrar/fyp-secure-file-platform)** — 我们四人毕业设计的加密文件分享平台（[网站](https://secureview.tech)）
 - **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)** — PyPI 上的 1.15.0：让 AI 软件读你自己的 Moodle 和 Ed，截止日期、评分反馈、全文搜索和整门课资料导出都有，`monash semester` 还能打出一周的私有视图并导成 `.ics`；学校邮箱和考勤是可选的，写操作前都会先问（[指南](https://docs.secureview.tech/zh-cn/study-kit/)）
 - **[Edge Fleet Ops Automation](https://github.com/Waldo0926/edge-fleet-ops-automation)** — 从早期 Linux 节点管理工具整理的脱敏版本
 - **[签到助手](https://github.com/Waldo0926/monash-attendance-reminder)** — 查签到码，学生自行确认提交，已上架 [Chrome 应用商店](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd?hl=zh-CN)
-- **[马莫百科问答机器人](https://github.com/Waldo0926/mumguide-wechat-bot)** — 在微信上回答学生问题并附来源
+- **[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)** — 在微信上回答学生问题并附来源
 - **[学生工具指南](https://docs.secureview.tech/zh-cn/)** — 上面这些工具的中英文安装和使用说明，页面写成可以直接丢给 AI，让它照着把工具装好（[代码](https://github.com/Waldo0926/monash-tools-docs)）
 
 **[读博客](https://blog.secureview.tech/zh/)** · **[看全部项目](https://blog.secureview.tech/zh/projects/)** · **[学生工具指南](https://docs.secureview.tech/zh-cn/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
@@ -91,7 +91,7 @@
 | --- | --- |
 | [ed-web](https://github.com/Waldo0926/ed-web) | 隐私优先的纯前端 Ed Discussion 工具，用于抓取、整理、搜索和总结课程论坛。 |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | 交换项目追踪器的公开演示版，用虚构数据（[在线演示](https://waldo0926.github.io/monash-abroad-tracker-demo/)）。私有正式系统自 2026 年 8 月起每天抓取约 164 个项目并遵守 `robots.txt`，支持字段级变化检测、与冻结的上一轮对比和人工核对的 QS 排名。 |
-| [quotegate](https://github.com/Waldo0926/quotegate) | 发布在 PyPI 上的小型 Python 库，没有任何依赖：大模型只能用资料里的原句回答，每句发出前由程序逐字核对。从微信问答机器人里拆出来的。 |
+| [quotegate](https://github.com/Waldo0926/quotegate) | 发布在 PyPI 上的小型 Python 库，没有任何依赖：大模型只能用资料里的原句回答，每句发出前由程序逐字核对。从[微信问答机器人](https://github.com/Waldo0926/wechat-bot)里拆出来的。 |
 
 #### 软件系统、网络与基础设施
 
