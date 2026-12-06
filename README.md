@@ -19,7 +19,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 ### Project Landscape
 
 <p align="center">
-  <img src="./assets/profile-overview/project-landscape-en.svg?v=9" width="100%" alt="Project landscape overview" />
+  <img src="./assets/profile-overview/project-landscape-en.svg?v=10" width="100%" alt="Project landscape overview" />
 </p>
 
 📫 **Get in touch**
@@ -49,13 +49,13 @@ I write about the engineering decisions and the things that went wrong on my **[
 ## Selected Projects
 
 <p align="center">
-  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/en/monash-hub.svg?v=3" width="47%" alt="Monash Hub" /></a>
+  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/en/monash-hub.svg?v=4" width="47%" alt="Monash Hub" /></a>
   <a href="https://github.com/jsonrar/fyp-secure-file-platform"><img src="./assets/profile-cards/en/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/en/monash-study-kit.svg?v=6" width="47%" alt="Monash Study Kit" /></a>
   <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/en/mumguide-wechat-bot.svg?v=2" width="47%" alt="MUMGuide Q&A Bot" /></a>
   <br /><br />
-  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/en/isolated-local-ai-gateway.svg?v=1" width="47%" alt="Isolated Local AI Gateway" /></a>
+  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/en/isolated-local-ai-gateway.svg?v=2" width="47%" alt="Isolated Local AI Gateway" /></a>
   <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/en/personal-infra-dr-suite.svg?v=1" width="47%" alt="Personal Infra DR Suite" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-content-pipeline"><img src="./assets/profile-cards/en/monash-content-pipeline.svg?v=1" width="47%" alt="Monash Content Pipeline" /></a>
@@ -137,7 +137,7 @@ For the full feature lists, screenshots, installation steps and tests, open each
 
 ## Technical Focus
 
-`Python` · `TypeScript` · `C++` · `MCP` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `Network Security` · `Infrastructure Automation` · `GitHub Actions`
+`Python` · `TypeScript` · `C++` · `MCP` · `Ollama` · `RAG` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `Astro` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `Network Security` · `Infrastructure Automation` · `GitHub Actions`
 
 ## GitHub Activity
 

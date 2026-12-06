@@ -14,12 +14,12 @@
 
 在 Monash University Malaysia 读计算机科学（算法与软件方向）。平时做学生工具、后端、安全项目，也折腾 Linux 服务器。其他仓库还有算法、数据、网络和早期课程实验。
 
-开发过程、遇到的问题和解决办法写在[我的博客](https://blog.secureview.tech)；想把公开项目一次看完，可以去[项目归档](https://blog.secureview.tech/zh/projects/)。
+开发过程、遇到的问题和解决办法写在[我的博客](https://blog.secureview.tech/zh/)；想把公开项目一次看完，可以去[项目归档](https://blog.secureview.tech/zh/projects/)。
 
 ### 项目方向总览
 
 <p align="center">
-  <img src="./assets/profile-overview/project-landscape-zh.svg?v=9" width="100%" alt="项目方向总览" />
+  <img src="./assets/profile-overview/project-landscape-zh.svg?v=10" width="100%" alt="项目方向总览" />
 </p>
 
 📫 **联系方式**
@@ -49,7 +49,7 @@
 ## 精选项目
 
 <p align="center">
-  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/zh/monash-hub.svg?v=3" width="47%" alt="Monash Hub" /></a>
+  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/zh/monash-hub.svg?v=4" width="47%" alt="Monash Hub" /></a>
   <a href="https://github.com/jsonrar/fyp-secure-file-platform"><img src="./assets/profile-cards/zh/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/zh/monash-study-kit.svg?v=6" width="47%" alt="Monash Study Kit" /></a>
@@ -137,7 +137,7 @@
 
 ## 技术方向
 
-`Python` · `TypeScript` · `C++` · `MCP` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `网络安全` · `基础设施自动化` · `GitHub Actions`
+`Python` · `TypeScript` · `C++` · `MCP` · `Ollama` · `RAG` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `Astro` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `网络安全` · `基础设施自动化` · `GitHub Actions`
 
 ## GitHub 活动
 
