@@ -20,11 +20,8 @@
       "zh": "四人毕业设计，浏览器端加密的文件共享平台。私有团队仓库的提交也算在这里。"
     },
     "Waldo0926/monash-study-kit": {
-      "en": "Local MCP server and CLI that connect Moodle and Ed to Claude, Codex or Cursor.",
-      "zh": "把 Moodle 和 Ed 接到 Claude 的本地 MCP 服务和命令行工具。"
-    },
-    "Waldo0926/mumguide-wechat-bot": {
-      "zh": "学生公众号的中文问答机器人，不接大模型。"
+      "en": "Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes.",
+      "zh": "把 Moodle、Ed 与 OnTrack 接到 Claude、ChatGPT、Cursor 或 Hermes 的本地 MCP 服务和命令行工具。"
     },
     "Waldo0926/monash-abroad-tracker-demo": {
       "zh": "交换项目追踪的公开 demo，用的是模拟数据。"
@@ -37,6 +34,34 @@
     },
     "Waldo0926/monash-attendance-reminder": {
       "zh": "从邮件、Moodle 和 Ed 找签到码并提醒签到的 Chrome 扩展，确认后才提交。"
+    },
+    "Waldo0926/wechat-bot": {
+      "en": "WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human.",
+      "zh": "马莫百科微信与 Monash Hub 问答机器人：规则优先，大模型只摘原文，答不上转人工。"
+    },
+    "Waldo0926/isolated-local-ai-gateway": {
+      "en": "VRAM-isolated local Ollama stack, 11-model 20 GB benchmark, lazy GPU reranker and nologin reverse tunnel.",
+      "zh": "单卡显存隔离本地大模型网关、20 GB 11 模型实测、GPU 重排微服务与最小权限隧道。"
+    },
+    "Waldo0926/personal-infra-dr-suite": {
+      "en": "Pull-based 3-2-1 off-site PostgreSQL/SQLite backups, integrity checks and GitHub repo mirroring.",
+      "zh": "拉取式 3-2-1 异地灾备、SQLite 在线快照校验、Uptime Kuma 与 GitHub 仓库冷备。"
+    },
+    "Waldo0926/monash-content-pipeline": {
+      "en": "Normalized official-page diffing, source-grounded local LLM briefs, Gotenberg PDFs and Flux covers.",
+      "zh": "官方页面归一化变更检测、带出处本地摘要、Gotenberg PDF 手册与封面生成流水线。"
+    },
+    "Waldo0926/monash-tools-docs": {
+      "en": "Bilingual Astro Starlight install and usage guides for Monash student tools.",
+      "zh": "Monash 学生工具的中英文 Astro Starlight 安装与使用指南。"
+    },
+    "Waldo0926/waldo0926.github.io": {
+      "en": "Bilingual engineering blog and public project archive built with Jekyll.",
+      "zh": "中英双语工程博客与公开项目归档（Jekyll）。"
+    },
+    "Waldo0926/uptime": {
+      "en": "Public uptime monitor and status page for my live services.",
+      "zh": "个人公开服务的在线状态监控页。"
     }
   }
 }
