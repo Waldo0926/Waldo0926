@@ -156,15 +156,15 @@ For the full feature lists, screenshots, installation steps and tests, open each
   <img src="./assets/activity/activity-en-light.svg" width="480" alt="Commits, pull requests and lines changed in the last 7 days" />
 </picture>
 
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat Q&A bot for 马莫百科 (Monash University Malaysia): rules first, quote-only AI fallback, the rest to a human <sub>8 commits · 8 PRs</sub>
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** <sub>4 commits · 3 PRs</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>2 commits · 3 PRs</sub>
-- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI that connect Moodle and Ed to Claude, Codex or Cursor. <sub>1 commit · 1 PR</sub>
-- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** <sub>1 commit · 1 PR</sub>
-- **[mumguide-wechat-bot](https://github.com/Waldo0926/mumguide-wechat-bot)** · WeChat Q&A bot for 马莫百科 (Monash University Malaysia): rules first, quote-only AI fallback, the rest to a human <sub>1 commit · 1 PR</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat Q&A bot for 马莫百科 (Monash University Malaysia): rules first, quote-only AI fallback, the rest to a human <sub>14 commits · 14 PRs</sub>
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** <sub>12 commits · 9 PRs</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>8 commits · 8 PRs</sub>
+- **[isolated-local-ai-gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)** · Multi-tenant VRAM-isolated local LLM gateway, least-privilege reverse SSH tunnel & RAG KB sharding toolkit <sub>5 commits</sub>
+- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI that connect Moodle and Ed to Claude, Codex or Cursor. <sub>3 commits · 3 PRs</sub>
+- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** <sub>3 commits · 2 PRs</sub>
 - 2 other private repos
 
-<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-05.</sub>
+<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-06.</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ## Portfolio Notes
