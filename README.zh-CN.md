@@ -19,7 +19,7 @@
 ### 项目方向总览
 
 <p align="center">
-  <img src="./assets/profile-overview/project-landscape-zh.svg?v=8" width="100%" alt="项目方向总览" />
+  <img src="./assets/profile-overview/project-landscape-zh.svg?v=9" width="100%" alt="项目方向总览" />
 </p>
 
 📫 **联系方式**
@@ -34,12 +34,6 @@
   <br />
   <a href="https://wa.me/60172560436"><img src="https://img.shields.io/badge/WhatsApp-%2B60%2017--256%200436-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://u.wechat.com/MF78QB01Ooq7L9GHgP8kzJ4?s=4"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-WenSX0926-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信" /></a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shuoxun-wen/"><img src="https://img.shields.io/badge/LinkedIn-Shuoxun%20Wen-0b0a09?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://blog.secureview.tech/zh/"><img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-blog.secureview.tech-0b0a09?style=flat-square&logo=jekyll&logoColor=white" alt="博客" /></a>
-  <a href="https://docs.secureview.tech/zh-cn/"><img src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7%E6%8C%87%E5%8D%97-docs.secureview.tech-0b0a09?style=flat-square&logo=astro&logoColor=white" alt="工具指南" /></a>
 </p>
 
 <table align="center">
@@ -58,37 +52,40 @@
   <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/zh/monash-hub.svg?v=3" width="47%" alt="Monash Hub" /></a>
   <a href="https://github.com/jsonrar/fyp-secure-file-platform"><img src="./assets/profile-cards/zh/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <br /><br />
-  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/zh/monash-study-kit.svg?v=5" width="47%" alt="Monash Study Kit" /></a>
-  <a href="https://github.com/Waldo0926/edge-fleet-ops-automation"><img src="./assets/profile-cards/zh/edge-fleet.svg?v=3" width="47%" alt="Edge Fleet Ops Automation" /></a>
+  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/zh/monash-study-kit.svg?v=6" width="47%" alt="Monash Study Kit" /></a>
+  <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/zh/mumguide-wechat-bot.svg?v=2" width="47%" alt="马莫百科问答机器人" /></a>
   <br /><br />
-  <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/zh/attendance-helper.svg?v=1" width="47%" alt="Monash Attendance Helper" /></a>
-  <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/zh/mumguide-wechat-bot.svg?v=2" width="47%" alt="MUMGuide Q&A Bot" /></a>
+  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/zh/isolated-local-ai-gateway.svg?v=1" width="47%" alt="独立本地大模型网关" /></a>
+  <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/zh/personal-infra-dr-suite.svg?v=1" width="47%" alt="个人跨机房灾备套件" /></a>
   <br /><br />
-  <a href="https://github.com/Waldo0926/monash-tools-docs"><img src="./assets/profile-cards/zh/monash-tools-docs.svg?v=1" width="47%" alt="学生工具指南" /></a>
+  <a href="https://github.com/Waldo0926/monash-content-pipeline"><img src="./assets/profile-cards/zh/monash-content-pipeline.svg?v=1" width="47%" alt="Monash 内容流水线" /></a>
+  <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/zh/attendance-helper.svg?v=1" width="47%" alt="签到助手" /></a>
 </p>
 
 想看详细功能、截图、安装和测试，直接打开对应的项目仓库：
 
-- **[Monash Hub](https://monashhub.secureview.tech)** — 查课程、排学位计划、算 WAM/GPA，还有重要日期、马来西亚学费和带出处的官方资料（[代码](https://github.com/Waldo0926/monash-hub)）
-- **[SecureView](https://github.com/jsonrar/fyp-secure-file-platform)** — 我们四人毕业设计的加密文件分享平台（[网站](https://secureview.tech)）
-- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)** — PyPI 上的 1.15.0：让 AI 软件读你自己的 Moodle 和 Ed，截止日期、评分反馈、全文搜索和整门课资料导出都有，`monash semester` 还能打出一周的私有视图并导成 `.ics`；学校邮箱和考勤是可选的，写操作前都会先问（[指南](https://docs.secureview.tech/zh-cn/study-kit/)）
-- **[Edge Fleet Ops Automation](https://github.com/Waldo0926/edge-fleet-ops-automation)** — 从早期 Linux 节点管理工具整理的脱敏版本
-- **[签到助手](https://github.com/Waldo0926/monash-attendance-reminder)** — 查签到码，学生自行确认提交，已上架 [Chrome 应用商店](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd?hl=zh-CN)
-- **[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)** — 在微信、公众号和 Monash Hub 网页上回答学生问题并附来源
-- **[学生工具指南](https://docs.secureview.tech/zh-cn/)** — 上面这些工具的中英文安装和使用说明，页面写成可以直接丢给 AI，让它照着把工具装好（[代码](https://github.com/Waldo0926/monash-tools-docs)）
+- **[Monash Hub](https://monashhub.secureview.tech)**：查课程、排学位计划、算 WAM/GPA，还有重要日期、马来西亚学费和带出处的官方资料（[代码](https://github.com/Waldo0926/monash-hub)）
+- **[SecureView](https://github.com/jsonrar/fyp-secure-file-platform)**：我们四人毕业设计的加密文件分享平台，含浏览器端加密、完整性校验、只读安全 Agent 与审计链（[网站](https://secureview.tech)）
+- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：PyPI 上的 1.19.1，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.secureview.tech/zh-cn/study-kit/)）
+- **[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)**：在微信、公众号和 Monash Hub 网页上回答学生问题并附来源，含投机检索、远程 GPU 重排与只摘原文核验
+- **[独立本地大模型网关](https://github.com/Waldo0926/isolated-local-ai-gateway)**：用户级隔离 Ollama、20 GB 显存 11 模型实测、空闲自动释放的 `bge-m3`/重排 GPU 微服务与无 Shell 反向 SSH 隧道
+- **[个人跨机房灾备套件](https://github.com/Waldo0926/personal-infra-dr-suite)**：拉取式 3-2-1 异地 PostgreSQL 与 SQLite 在线快照备份、gzip 与完整性校验、Uptime Kuma、Immich 与 GitHub 冷备模板
+- **[Monash 内容流水线](https://github.com/Waldo0926/monash-content-pipeline)**：官方页面归一化变更检测、带出处的本地大模型摘要、Gotenberg A4 PDF 新生手册构建与 Flux + Pillow 封面生成
+- **[签到助手](https://github.com/Waldo0926/monash-attendance-reminder)**：通过本地 OCR 查签到码，学生自行确认提交，已上架 [Chrome 应用商店](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd?hl=zh-CN)
 
 **[读博客](https://blog.secureview.tech/zh/)** · **[看全部项目](https://blog.secureview.tech/zh/projects/)** · **[学生工具指南](https://docs.secureview.tech/zh-cn/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
 
 ## 更多项目
 
 <details>
-<summary><strong>另外 23 个课程衍生与独立项目（按方向分组）</strong></summary>
+<summary><strong>另外 27 个课程衍生与独立项目（按方向分组）</strong></summary>
 <br />
 
 #### 学生工具、库与网页应用
 
 | 项目 | 做的是什么 |
 | --- | --- |
+| [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Monash 学生工具的中英文 Astro Starlight 安装与使用指南，页面可直接交给 AI 自动安装（[网站](https://docs.secureview.tech/zh-cn/)）。 |
 | [ed-web](https://github.com/Waldo0926/ed-web) | 隐私优先的纯前端 Ed Discussion 工具，用于抓取、整理、搜索和总结课程论坛。 |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | 交换项目追踪器的公开演示版，用虚构数据（[在线演示](https://waldo0926.github.io/monash-abroad-tracker-demo/)）。私有正式系统自 2026 年 8 月起每天抓取约 164 个项目并遵守 `robots.txt`，支持字段级变化检测、与冻结的上一轮对比和人工核对的 QS 排名。 |
 | [quotegate](https://github.com/Waldo0926/quotegate) | 发布在 PyPI 上的小型 Python 库，没有任何依赖：大模型只能用资料里的原句回答，每句发出前由程序逐字核对。从[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)里拆出来的。 |
@@ -97,11 +94,14 @@
 
 | 项目 | 做的是什么 |
 | --- | --- |
+| [edge-fleet-ops-automation](https://github.com/Waldo0926/edge-fleet-ops-automation) | 早期 Linux 边缘节点集群巡检、磁盘健康与状态化告警工具的脱敏历史重构版。 |
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | 虚构企业的网络安全设计，写成 architecture-as-code，由 CI 里的校验器自动检查。 |
 | [streamswitch](https://github.com/Waldo0926/streamswitch) | 基于 RxJS 的响应式数据包路由小游戏，使用不可变状态、确定性模拟与可测试事件流实现。 |
-| [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | 基于爱快路由器 API 的家庭实验室网络自动化重构：受控连接清理、WAN/PPPoE/LAN 监控与状态化告警/恢复追踪。 |
+| [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | 基于爱快路由器 API 的家庭实验室网络自动化历史重构：受控连接清理、WAN/PPPoE/LAN 监控与状态化告警/恢复追踪。 |
 | [wifi-site-survey-analysis](https://github.com/Waldo0926/wifi-site-survey-analysis) | 隐私安全的 Wi-Fi 现场勘测分析：RSSI、信道使用、物理 AP 去重漫游分析与可复现 Python 可视化。 |
 | [bike-share-visualizer-cpp](https://github.com/Waldo0926/bike-share-visualizer-cpp) | 将 2021 年课程设计中基于 MFC 的共享单车站点可视化程序，重构为带真实数据测试与跨平台 CI 的现代 C++17 实现。 |
+| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | 中英双语工程博客与公开项目归档，基于 Jekyll、GitHub Pages 与 VPS 自动同步（[网站](https://blog.secureview.tech/zh/)）。 |
+| [uptime](https://github.com/Waldo0926/uptime) | 个人公开服务的自动状态监控与在线状态页（[状态页](https://waldo0926.github.io/uptime/)）。 |
 
 #### 算法、数据结构与底层编程
 

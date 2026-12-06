@@ -19,7 +19,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 ### Project Landscape
 
 <p align="center">
-  <img src="./assets/profile-overview/project-landscape-en.svg?v=8" width="100%" alt="Project landscape overview" />
+  <img src="./assets/profile-overview/project-landscape-en.svg?v=9" width="100%" alt="Project landscape overview" />
 </p>
 
 📫 **Get in touch**
@@ -34,12 +34,6 @@ I write about the engineering decisions and the things that went wrong on my **[
   <br />
   <a href="https://wa.me/60172560436"><img src="https://img.shields.io/badge/WhatsApp-%2B60%2017--256%200436-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://u.wechat.com/MF78QB01Ooq7L9GHgP8kzJ4?s=4"><img src="https://img.shields.io/badge/WeChat-WenSX0926-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat" /></a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shuoxun-wen/"><img src="https://img.shields.io/badge/LinkedIn-Shuoxun%20Wen-0b0a09?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://blog.secureview.tech/"><img src="https://img.shields.io/badge/Blog-blog.secureview.tech-0b0a09?style=flat-square&logo=jekyll&logoColor=white" alt="Blog" /></a>
-  <a href="https://docs.secureview.tech/"><img src="https://img.shields.io/badge/Docs-docs.secureview.tech-0b0a09?style=flat-square&logo=astro&logoColor=white" alt="Tool guides" /></a>
 </p>
 
 <table align="center">
@@ -58,37 +52,40 @@ I write about the engineering decisions and the things that went wrong on my **[
   <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/en/monash-hub.svg?v=3" width="47%" alt="Monash Hub" /></a>
   <a href="https://github.com/jsonrar/fyp-secure-file-platform"><img src="./assets/profile-cards/en/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <br /><br />
-  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/en/monash-study-kit.svg?v=5" width="47%" alt="Monash Study Kit" /></a>
-  <a href="https://github.com/Waldo0926/edge-fleet-ops-automation"><img src="./assets/profile-cards/en/edge-fleet.svg?v=3" width="47%" alt="Edge Fleet Ops Automation" /></a>
-  <br /><br />
-  <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/en/attendance-helper.svg?v=1" width="47%" alt="Monash Attendance Helper" /></a>
+  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/en/monash-study-kit.svg?v=6" width="47%" alt="Monash Study Kit" /></a>
   <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/en/mumguide-wechat-bot.svg?v=2" width="47%" alt="MUMGuide Q&A Bot" /></a>
   <br /><br />
-  <a href="https://github.com/Waldo0926/monash-tools-docs"><img src="./assets/profile-cards/en/monash-tools-docs.svg?v=1" width="47%" alt="Monash Student Tools docs" /></a>
+  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/en/isolated-local-ai-gateway.svg?v=1" width="47%" alt="Isolated Local AI Gateway" /></a>
+  <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/en/personal-infra-dr-suite.svg?v=1" width="47%" alt="Personal Infra DR Suite" /></a>
+  <br /><br />
+  <a href="https://github.com/Waldo0926/monash-content-pipeline"><img src="./assets/profile-cards/en/monash-content-pipeline.svg?v=1" width="47%" alt="Monash Content Pipeline" /></a>
+  <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/en/attendance-helper.svg?v=1" width="47%" alt="Monash Attendance Helper" /></a>
 </p>
 
 For the full feature lists, screenshots, installation steps and tests, open each repository:
 
-- **[Monash Hub](https://monashhub.secureview.tech)** — look up Monash units, plan a degree, calculate WAM/GPA, check key dates and Malaysia tuition fees, and read official guides with the source next to each answer ([code](https://github.com/Waldo0926/monash-hub)).
-- **[SecureView](https://github.com/jsonrar/fyp-secure-file-platform)** — encrypted file sharing, integrity and audit trails, built with our four-person FYP team ([website](https://secureview.tech)).
-- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)** — 1.15.0 on PyPI: your AI app reads your own Moodle and Ed, from deadlines and marking feedback to full-text search and whole-unit exports, and `monash semester` prints a private week view it can also write out as an `.ics` file. School mail and attendance are optional and ask before anything is written ([guide](https://docs.secureview.tech/study-kit/)).
-- **[Edge Fleet Ops Automation](https://github.com/Waldo0926/edge-fleet-ops-automation)** — sanitized reconstruction of Linux fleet health checks and alerts.
-- **[Attendance Helper](https://github.com/Waldo0926/monash-attendance-reminder)** — Chrome extension that finds attendance codes; the student confirms any submission. On the [Chrome Web Store](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd).
-- **[MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot)** — Chinese Q&A for 马莫百科 on WeChat, the official account and Monash Hub, with links to sources and a quote-checking fallback.
-- **[Monash Student Tools docs](https://docs.secureview.tech)** — install and usage guides for these tools in English and Chinese, written so a student can hand the page to their AI and have it set up ([code](https://github.com/Waldo0926/monash-tools-docs)).
+- **[Monash Hub](https://monashhub.secureview.tech)**: look up Monash units, plan a degree, calculate WAM/GPA, check key dates and Malaysia tuition fees, and read official guides with the source next to each answer ([code](https://github.com/Waldo0926/monash-hub)).
+- **[SecureView](https://github.com/jsonrar/fyp-secure-file-platform)**: encrypted file sharing, integrity verification, deterministic security agent and audit trails, built with our four-person FYP team ([website](https://secureview.tech)).
+- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**: 1.19.1 on PyPI: your AI app reads your own Moodle, Ed and OnTrack/Doubtfire, with full-text search, whole-unit exports, `monash connect hermes` and `monash semester` `.ics` views. School mail, attendance and OnTrack writes are optional and confirm before anything is written ([guide](https://docs.secureview.tech/study-kit/)).
+- **[MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot)**: Chinese Q&A for 马莫百科 on WeChat, the official account and Monash Hub, with speculative retrieval, remote GPU reranking, source links and a quote-checking fallback.
+- **[Isolated Local AI Gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)**: user-level Ollama isolation, 11-model 20 GB VRAM benchmark, lazy-loaded `bge-m3`/reranker GPU server with idle unload, and a `nologin` reverse SSH tunnel.
+- **[Personal Infra DR Suite](https://github.com/Waldo0926/personal-infra-dr-suite)**: pull-based 3-2-1 off-site PostgreSQL and online SQLite backups, gzip/integrity checks, Uptime Kuma, Immich and GitHub cold-mirror templates.
+- **[Monash Content Pipeline](https://github.com/Waldo0926/monash-content-pipeline)**: whitespace-normalized official-page diffing, source-grounded local LLM briefs, Gotenberg A4 PDF handbook compilation and Flux + Pillow cover generation.
+- **[Attendance Helper](https://github.com/Waldo0926/monash-attendance-reminder)**: Chrome extension that finds attendance codes via local OCR; the student confirms any submission. On the [Chrome Web Store](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd).
 
 **[Read the blog](https://blog.secureview.tech)** · **[Browse the full project archive](https://blog.secureview.tech/projects/)** · **[Tool guides](https://docs.secureview.tech)** · **[Service status](https://waldo0926.github.io/uptime/)**
 
 ## More Projects
 
 <details>
-<summary><strong>23 more coursework-derived and independent projects, grouped by area</strong></summary>
+<summary><strong>27 more coursework-derived and independent projects, grouped by area</strong></summary>
 <br />
 
 #### Student Tools, Libraries & Web Utilities
 
 | Project | What it does |
 | --- | --- |
+| [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Bilingual Astro Starlight install and usage guides for the Monash student tools, written so a student can hand the page to their AI ([live site](https://docs.secureview.tech)). |
 | [ed-web](https://github.com/Waldo0926/ed-web) | A privacy-first, client-side web app for fetching, organising, searching, and summarising Ed Discussion course forums. |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | Public demo of my exchange tracker on synthetic data ([live demo](https://waldo0926.github.io/monash-abroad-tracker-demo/)). The private system has crawled ~164 programs daily since August 2026, honouring `robots.txt`, with field-level change detection, a frozen previous-round comparison and hand-verified QS rankings. |
 | [quotegate](https://github.com/Waldo0926/quotegate) | A small Python library on PyPI with no dependencies: a language model may answer only with sentences quoted from your passages, and each quote is checked in code before it is sent. Pulled out of the [MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot). |
@@ -97,11 +94,14 @@ For the full feature lists, screenshots, installation steps and tests, open each
 
 | Project | What it does |
 | --- | --- |
+| [edge-fleet-ops-automation](https://github.com/Waldo0926/edge-fleet-ops-automation) | Sanitized historical reconstruction of Linux fleet health checks, disk/workload audits and stateful alerts. |
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | Fictional enterprise network design written as architecture-as-code and checked by an automated validator in CI. |
 | [streamswitch](https://github.com/Waldo0926/streamswitch) | An RxJS packet-routing game demonstrating immutable state, typed event streams, deterministic simulation, and testable functional-reactive architecture. |
-| [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | A sanitized reconstruction of iKuai homelab automation with router API integration, guarded connection cleanup, WAN/PPPoE/LAN monitoring, and stateful alert/recovery tracking. |
+| [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | A sanitized historical reconstruction of iKuai homelab automation with router API integration, guarded connection cleanup, WAN/PPPoE/LAN monitoring, and stateful alert/recovery tracking. |
 | [wifi-site-survey-analysis](https://github.com/Waldo0926/wifi-site-survey-analysis) | Privacy-safe Wi-Fi site survey analysis with RSSI, channel usage, and physical-AP-aware roaming overlap. |
 | [bike-share-visualizer-cpp](https://github.com/Waldo0926/bike-share-visualizer-cpp) | A modernised C++17 reimplementation of an MFC bike-share station visualiser, with real-data tests and cross-platform CI. |
+| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | Bilingual engineering blog and public project archive built with Jekyll, GitHub Pages and VPS sync ([live site](https://blog.secureview.tech)). |
+| [uptime](https://github.com/Waldo0926/uptime) | Automated uptime monitor and status page for my public services ([status page](https://waldo0926.github.io/uptime/)). |
 
 #### Algorithms, Data Structures & Low-Level Programming
 
