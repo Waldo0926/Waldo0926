@@ -156,15 +156,15 @@ For the full feature lists, screenshots, installation steps and tests, open each
   <img src="./assets/activity/activity-en-light.svg" width="480" alt="Commits, pull requests and lines changed in the last 7 days" />
 </picture>
 
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>20 commits · 20 PRs</sub>
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>12 commits · 10 PRs</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>10 commits · 12 PRs</sub>
-- **[isolated-local-ai-gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)** · VRAM-isolated local Ollama stack, 11-model 20 GB benchmark, lazy GPU reranker and nologin reverse tunnel. <sub>6 commits · 1 PR</sub>
-- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>3 commits · 4 PRs</sub>
-- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>3 commits · 3 PRs</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>23 commits · 23 PRs</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>21 commits · 20 PRs</sub>
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>16 commits · 13 PRs</sub>
+- **[isolated-local-ai-gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)** · VRAM-isolated local Ollama stack, 11-model 20 GB benchmark, lazy GPU reranker and nologin reverse tunnel. <sub>9 commits · 3 PRs</sub>
+- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>6 commits · 7 PRs</sub>
+- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>6 commits · 6 PRs</sub>
 - 2 other private repos
 
-<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-06.</sub>
+<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-07.</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ## Portfolio Notes
