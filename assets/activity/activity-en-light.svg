@@ -7,15 +7,15 @@
   <text x="456" y="72" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan>27</tspan></text>
   <line x1="24" y1="82" x2="456" y2="82" stroke="#eaeef2" />
   <text x="24" y="102" fill="#656d76" font-size="14">Commits</text>
-  <text x="456" y="102" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan>159</tspan></text>
+  <text x="456" y="102" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan>128</tspan></text>
   <line x1="24" y1="112" x2="456" y2="112" stroke="#eaeef2" />
   <text x="24" y="132" fill="#656d76" font-size="14">Pull requests</text>
-  <text x="456" y="132" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan>120</tspan></text>
+  <text x="456" y="132" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan>115</tspan></text>
   <line x1="24" y1="142" x2="456" y2="142" stroke="#eaeef2" />
   <text x="24" y="162" fill="#656d76" font-size="14">Lines changed</text>
-  <text x="456" y="162" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan fill="#1a7f37">+35,042</tspan><tspan> / </tspan><tspan fill="#cf222e">−6,758</tspan></text>
+  <text x="456" y="162" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan fill="#1a7f37">+28,821</tspan><tspan> / </tspan><tspan fill="#cf222e">−6,123</tspan></text>
   <line x1="24" y1="172" x2="456" y2="172" stroke="#eaeef2" />
   <text x="24" y="192" fill="#656d76" font-size="14">Net</text>
-  <text x="456" y="192" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan>+28,284</tspan></text>
+  <text x="456" y="192" fill="#1f2328" font-size="14" font-weight="600" text-anchor="end"><tspan>+22,698</tspan></text>
   </g>
 </svg>
