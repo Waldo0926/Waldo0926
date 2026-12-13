@@ -22,7 +22,7 @@
   <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/zh/mumguide-wechat-bot.svg?v=3" width="47%" alt="马莫百科问答机器人" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/quotegate"><img src="./assets/profile-cards/zh/quotegate.svg?v=1" width="47%" alt="quotegate" /></a>
-  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/zh/isolated-local-ai-gateway.svg?v=2" width="47%" alt="独立本地大模型网关" /></a>
+  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/zh/isolated-local-ai-gateway.svg?v=3" width="47%" alt="独立本地大模型网关" /></a>
   <br /><br />
   <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/zh/personal-infra-dr-suite.svg?v=2" width="47%" alt="个人跨机房灾备套件" /></a>
   <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/zh/attendance-helper.svg?v=2" width="47%" alt="Monash 签到助手" /></a>
@@ -43,7 +43,7 @@
 
 </details>
 
-**[读博客](https://blog.secureview.tech/zh/)** · **[看全部项目](https://blog.secureview.tech/zh/projects/)** · **[学生工具指南](https://docs.secureview.tech/zh-cn/)** · **[quotegate (PyPI)](https://pypi.org/project/quotegate/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
+**[读博客](https://blog.secureview.tech/zh/)** · **[看全部项目](https://blog.secureview.tech/zh/projects/)** · **[学生工具指南](https://docs.secureview.tech/zh-cn/)** · **[Monash Study Kit (PyPI)](https://pypi.org/project/monash-study-kit/)** · **[quotegate (PyPI)](https://pypi.org/project/quotegate/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
 
 ## 更多项目
 
@@ -117,7 +117,7 @@
 
 ## 作品集说明
 
-有几个仓库是在重做我本科早期的课程项目。遇到这种情况，我会把项目的历史记录保留清楚，把原本的课程作业和后来的重构、测试、文档、工程改进部分区分开。
+有几个仓库是在重做我本科早期的课程项目。遇到这种情况，我会把项目的历史记录保留清楚，把原本的课程作业和后来的重构、测试、文档、工程改进部分区分开。已经收尾的课程作业仓库（共 19 个）已在 GitHub 标为只读归档，方便浏览时一眼区分长期维护的生产项目与历史课程作品集。
 
 另外有一些仓库是从真实私有环境中脱敏重构出来的公开展示版本；会保留工程思路，但不会公开凭据、私有拓扑、运营标识或生产环境细节。
 
