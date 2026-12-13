@@ -21,10 +21,10 @@ I write about the engineering decisions and the things that went wrong on my **[
   <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/en/monash-study-kit.svg?v=7" width="47%" alt="Monash Study Kit" /></a>
   <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/en/mumguide-wechat-bot.svg?v=3" width="47%" alt="MUMGuide Q&A Bot" /></a>
   <br /><br />
+  <a href="https://github.com/Waldo0926/quotegate"><img src="./assets/profile-cards/en/quotegate.svg?v=1" width="47%" alt="quotegate" /></a>
   <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/en/isolated-local-ai-gateway.svg?v=3" width="47%" alt="Isolated Local AI Gateway" /></a>
-  <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/en/personal-infra-dr-suite.svg?v=2" width="47%" alt="Personal Infra DR Suite" /></a>
   <br /><br />
-  <a href="https://github.com/Waldo0926/monash-content-pipeline"><img src="./assets/profile-cards/en/monash-content-pipeline.svg?v=2" width="47%" alt="Monash Content Pipeline" /></a>
+  <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/en/personal-infra-dr-suite.svg?v=2" width="47%" alt="Personal Infra DR Suite" /></a>
   <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/en/attendance-helper.svg?v=2" width="47%" alt="Monash Attendance Helper" /></a>
 </p>
 
@@ -36,11 +36,10 @@ I write about the engineering decisions and the things that went wrong on my **[
 - **[SecureView](https://github.com/Waldo0926/SecureView)**: encrypted file sharing, integrity verification, deterministic security agent and audit trails, built with our four-person FYP team ([website](https://secureview.tech), [team repo](https://github.com/jsonrar/fyp-secure-file-platform)).
 - **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**: published on [PyPI](https://pypi.org/project/monash-study-kit/): your AI app reads your own Moodle, Ed and OnTrack/Doubtfire, with full-text search, budgeted unit context packs (`<untrusted_content>` boundaries), whole-unit exports, `monash connect hermes` and `monash semester` `.ics` views. Local library auth (`1.23`), school mail, attendance and OnTrack writes are optional and confirm before anything is written ([guide](https://docs.secureview.tech/study-kit/)).
 - **[MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot)**: Chinese Q&A for 马莫百科 on WeChat, the official account and Monash Hub, with speculative retrieval, remote GPU reranking, source links and a quote-checking fallback.
+- **[quotegate](https://github.com/Waldo0926/quotegate)**: zero-dependency Python library on [PyPI](https://pypi.org/project/quotegate/) extracted from MUMGuide Q&A Bot: enforces verbatim quote-only LLM responses verified against source passages in code.
 - **[Isolated Local AI Gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)**: user-level Ollama isolation, 11-model 20 GB VRAM benchmark, lazy-loaded `bge-m3`/reranker GPU server with idle unload, and a `nologin` reverse SSH tunnel.
 - **[Personal Infra DR Suite](https://github.com/Waldo0926/personal-infra-dr-suite)**: pull-based 3-2-1 off-site PostgreSQL and online SQLite backups, gzip/integrity checks, Uptime Kuma, Immich and GitHub cold-mirror templates.
-- **[Monash Content Pipeline](https://github.com/Waldo0926/monash-content-pipeline)**: whitespace-normalized official-page diffing, source-grounded local LLM briefs, Gotenberg A4 PDF handbook compilation and Flux + Pillow cover generation.
 - **[Monash Attendance Helper](https://github.com/Waldo0926/monash-attendance-reminder)**: Chrome extension that finds attendance codes via local OCR; the student confirms any submission. On the [Chrome Web Store](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd).
-- **[quotegate](https://github.com/Waldo0926/quotegate)**: zero-dependency Python library on [PyPI](https://pypi.org/project/quotegate/) extracted from MUMGuide Q&A Bot: enforces verbatim quote-only LLM responses verified against source passages in code.
 
 </details>
 
@@ -65,7 +64,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 | [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Bilingual Astro Starlight install and usage guides for the Monash student tools, written so a student can hand the page to their AI ([live site](https://docs.secureview.tech)). |
 | [ed-web](https://github.com/Waldo0926/ed-web) | A privacy-first, client-side web app for fetching, organising, searching, summarising and one-click zipping Ed Discussion lessons and attachments, before [Monash Study Kit](https://github.com/Waldo0926/monash-study-kit). |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | Public demo of my exchange tracker on synthetic data ([live demo](https://waldo0926.github.io/monash-abroad-tracker-demo/)). The private system has crawled ~164 programs daily since August 2026, honouring `robots.txt`, with field-level change detection, a frozen previous-round comparison and hand-verified QS rankings. |
-| [quotegate](https://github.com/Waldo0926/quotegate) | A small Python library on PyPI with no dependencies: a language model may answer only with sentences quoted from your passages, and each quote is checked in code before it is sent. Pulled out of the [MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot). |
+| [monash-content-pipeline](https://github.com/Waldo0926/monash-content-pipeline) | Whitespace-normalized official-page diffing, source-grounded local LLM briefs, Gotenberg A4 PDF handbook compilation and Flux + Pillow cover generation. |
 | [streamswitch](https://github.com/Waldo0926/streamswitch) | An RxJS packet-routing game demonstrating immutable state, typed event streams, deterministic simulation, and testable functional-reactive architecture. |
 
 #### Software Systems, Networking & Infrastructure
