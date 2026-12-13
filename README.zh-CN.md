@@ -155,13 +155,13 @@
   </picture>
 </p>
 
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · 中英双语工程博客与公开项目归档（Jekyll）。 <sub>17 次提交 · 9 个 PR</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · 给 Monash 学生用的课程、学位和官方政策检索网站，已上线。 <sub>16 次提交 · 17 个 PR</sub>
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · 马莫百科微信与 Monash Hub 问答机器人：规则优先，大模型只摘原文，答不上转人工。 <sub>10 次提交 · 14 个 PR</sub>
-- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Monash 学生工具的中英文 Astro Starlight 安装与使用指南。 <sub>6 次提交 · 4 个 PR</sub>
-- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · 把 Moodle、Ed 与 OnTrack 接到 Claude、ChatGPT、Cursor 或 Hermes 的本地 MCP 服务和命令行工具。 <sub>4 次提交 · 4 个 PR</sub>
-- **[isolated-local-ai-gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)** · 单卡显存隔离本地大模型网关、20 GB 11 模型实测、GPU 重排微服务与最小权限隧道。 <sub>3 次提交 · 3 个 PR</sub>
-- 另外 2 个私有仓库
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · 中英双语工程博客与公开项目归档（Jekyll）。 <sub>18 次提交 · 12 个 PR</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · 给 Monash 学生用的课程、学位和官方政策检索网站，已上线。 <sub>11 次提交 · 18 个 PR</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · 马莫百科微信与 Monash Hub 问答机器人：规则优先，大模型只摘原文，答不上转人工。 <sub>10 次提交 · 17 个 PR</sub>
+- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Monash 学生工具的中英文 Astro Starlight 安装与使用指南。 <sub>7 次提交 · 6 个 PR</sub>
+- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · 把 Moodle、Ed 与 OnTrack 接到 Claude、ChatGPT、Cursor 或 Hermes 的本地 MCP 服务和命令行工具。 <sub>6 次提交 · 8 个 PR</sub>
+- **[isolated-local-ai-gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)** · 单卡显存隔离本地大模型网关、20 GB 11 模型实测、GPU 重排微服务与最小权限隧道。 <sub>2 次提交 · 4 个 PR</sub>
+- 另外 3 个私有仓库
 
 <sub>统计各仓库默认分支上的提交和我开的 PR，包括私有仓库。由 GitHub Actions 每天更新，上次更新 2026-12-13。</sub>
 <!-- RECENT_ACTIVITY:END -->
