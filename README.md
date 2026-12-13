@@ -43,7 +43,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 </details>
 
-**[Read the blog](https://blog.secureview.tech)** · **[Browse the full project archive](https://blog.secureview.tech/projects/)** · **[Tool guides](https://docs.secureview.tech)** · **[quotegate on PyPI](https://pypi.org/project/quotegate/)** · **[Service status](https://waldo0926.github.io/uptime/)**
+**[Read the blog](https://blog.secureview.tech)** · **[Browse the full project archive](https://blog.secureview.tech/projects/)** · **[Tool guides](https://docs.secureview.tech)** · **[Monash Study Kit on PyPI](https://pypi.org/project/monash-study-kit/)** · **[quotegate on PyPI](https://pypi.org/project/quotegate/)** · **[Service status](https://waldo0926.github.io/uptime/)**
 
 ## More Projects
 
@@ -117,7 +117,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 ## Portfolio Notes
 
-Some repositories revisit coursework from my earlier undergraduate studies. Where that is the case, I keep the project history explicit and separate the original coursework from later refactoring, testing, documentation, and engineering improvements.
+Some repositories revisit coursework from my earlier undergraduate studies. Where that is the case, I keep the project history explicit and separate the original coursework from later refactoring, testing, documentation, and engineering improvements. Completed coursework repositories (19 repos) are archived read-only on GitHub so active production systems and libraries stand out clearly.
 
 Other repositories are sanitized reconstructions of systems that previously ran in private environments. Those projects preserve the engineering approach while intentionally removing credentials, private topology, operational identifiers, and production-specific details.
 
