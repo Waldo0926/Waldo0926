@@ -34,7 +34,7 @@
 
 - **[Monash Hub](https://monashhub.secureview.tech)**：查课程、排学位计划、算 WAM/GPA，还有重要日期、马来西亚学费和带出处的官方资料（[代码](https://github.com/Waldo0926/monash-hub)）
 - **[SecureView](https://github.com/Waldo0926/SecureView)**：我们四人毕业设计的加密文件分享平台，含浏览器端加密、完整性校验、只读安全 Agent 与审计链（[网站](https://secureview.tech)，[团队仓库](https://github.com/jsonrar/fyp-secure-file-platform)）
-- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：已发布到 [PyPI](https://pypi.org/project/monash-study-kit/)，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.secureview.tech/zh-cn/study-kit/)）
+- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：已发布到 [PyPI](https://pypi.org/project/monash-study-kit/)，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、按Token预算打包课程上下文（含 `<untrusted_content>` 数据边界）、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；本地资料库鉴权（`1.23`）、学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.secureview.tech/zh-cn/study-kit/)）
 - **[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)**：在微信、公众号和 Monash Hub 网页上回答学生问题并附来源，含投机检索、远程 GPU 重排与只摘原文核验
 - **[独立本地大模型网关](https://github.com/Waldo0926/isolated-local-ai-gateway)**：用户级隔离 Ollama、20 GB 显存 11 模型实测、空闲自动释放的 `bge-m3`/重排 GPU 微服务与无 Shell 反向 SSH 隧道
 - **[个人跨机房灾备套件](https://github.com/Waldo0926/personal-infra-dr-suite)**：拉取式 3-2-1 异地 PostgreSQL 与 SQLite 在线快照备份、gzip 与完整性校验、Uptime Kuma、Immich 与 GitHub 冷备模板
@@ -63,7 +63,7 @@
 | 项目 | 做的是什么 |
 | --- | --- |
 | [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Monash 学生工具的中英文 Astro Starlight 安装与使用指南，页面可直接交给 AI 自动安装（[网站](https://docs.secureview.tech/zh-cn/)）。 |
-| [ed-web](https://github.com/Waldo0926/ed-web) | 隐私优先的纯前端 Ed Discussion 工具，用于抓取、整理、搜索和总结课程论坛。 |
+| [ed-web](https://github.com/Waldo0926/ed-web) | 隐私优先的纯前端 Ed Discussion 工具，用于抓取、整理、搜索、总结论坛并一键打包课程资料与正文附件，也是 [Monash Study Kit](https://github.com/Waldo0926/monash-study-kit) 的前身之一。 |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | 交换项目追踪器的公开演示版，用虚构数据（[在线演示](https://waldo0926.github.io/monash-abroad-tracker-demo/)）。私有正式系统自 2026 年 8 月起每天抓取约 164 个项目并遵守 `robots.txt`，支持字段级变化检测、与冻结的上一轮对比和人工核对的 QS 排名。 |
 | [quotegate](https://github.com/Waldo0926/quotegate) | 发布在 PyPI 上的小型 Python 库，没有任何依赖：大模型只能用资料里的原句回答，每句发出前由程序逐字核对。从[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)里拆出来的。 |
 | [streamswitch](https://github.com/Waldo0926/streamswitch) | 基于 RxJS 的响应式数据包路由小游戏，使用不可变状态、确定性模拟与可测试事件流实现。 |
