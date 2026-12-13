@@ -316,10 +316,12 @@ export function renderBlock(activity, lang, text, config, login, date) {
   if (hiddenPrivate > 0) lines.push(`- ${text.otherPrivate(hiddenPrivate)}`);
 
   const panel = [
-    `<picture>`,
-    `  <source media="(prefers-color-scheme: dark)" srcset="./${ASSET_DIR}/activity-${lang}-dark.svg" />`,
-    `  <img src="./${ASSET_DIR}/activity-${lang}-light.svg" width="480" alt="${escapeXml(text.alt)}" />`,
-    `</picture>`,
+    `<p align="center">`,
+    `  <picture>`,
+    `    <source media="(prefers-color-scheme: dark)" srcset="./${ASSET_DIR}/activity-${lang}-dark.svg" />`,
+    `    <img src="./${ASSET_DIR}/activity-${lang}-light.svg" width="480" alt="${escapeXml(text.alt)}" />`,
+    `  </picture>`,
+    `</p>`,
   ].join("\n");
 
   return [`### ${text.heading}`, "", panel, "", lines.length ? lines.join("\n") : text.empty, "", `<sub>${text.note(date)}</sub>`].join("\n");
