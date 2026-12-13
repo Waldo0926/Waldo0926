@@ -8,7 +8,7 @@
   <a href="https://github.com/Waldo0926"><img src="https://img.shields.io/badge/%E5%B8%B8%E9%A9%BB-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%20%2F%20%E4%B8%AD%E5%9B%BD-2563eb?style=for-the-badge" alt="常驻 马来西亚 / 中国" /></a>
 </p>
 
-在 Monash University Malaysia 读计算机科学（算法与软件方向）。平时做学生工具、后端、安全项目，也折腾 Linux 服务器。其他仓库还有算法、数据、网络和早期课程实验。
+在 Monash University莫纳什大学读计算机科学（算法与软件方向）。平时做学生工具、后端、安全项目，也折腾 Linux 服务器。其他仓库还有算法、数据、网络和早期课程实验。
 
 开发过程、遇到的问题和解决办法写在[我的博客](https://blog.secureview.tech/zh/)；想把公开项目一次看完，可以去[项目归档](https://blog.secureview.tech/zh/projects/)。
 
