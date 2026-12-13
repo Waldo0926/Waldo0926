@@ -8,7 +8,7 @@
   <a href="https://github.com/Waldo0926"><img src="https://img.shields.io/badge/Location-Malaysia%20%2F%20China-2563eb?style=for-the-badge" alt="Location - Malaysia / China" /></a>
 </p>
 
-I study **Computer Science (Algorithms & Software) at Monash University Malaysia**. I build tools for students, work on backend and security projects, and tinker with Linux and self-hosted services. My other repositories cover algorithms, data, networking and earlier coursework.
+I study **Computer Science (Algorithms & Software) at Monash University**. I build tools for students, work on backend and security projects, and tinker with Linux and self-hosted services. My other repositories cover algorithms, data, networking and earlier coursework.
 
 I write about the engineering decisions and the things that went wrong on my **[blog](https://blog.secureview.tech)**. The **[project archive](https://blog.secureview.tech/projects/)** has a shorter description of each public repository.
 
