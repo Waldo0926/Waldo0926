@@ -54,7 +54,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 </p>
 
 <details>
-<summary><strong>27 more coursework-derived and independent projects, grouped by area</strong></summary>
+<summary><strong>28 more coursework-derived and independent projects, grouped by area</strong></summary>
 <br />
 
 #### Student Tools, Libraries & Web Utilities
@@ -71,6 +71,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 | Project | What it does |
 | --- | --- |
+| [ops-postmortems](https://github.com/Waldo0926/ops-postmortems) | Sanitized write ups of real Linux server incidents from my internship: nftables blocking IPv6 NDP, site sensors lost after a router reboot, and a GPU video batch rolled back after frame checks. A CI check blocks real IPs, domains and names. |
 | [edge-fleet-ops-automation](https://github.com/Waldo0926/edge-fleet-ops-automation) | Sanitized historical reconstruction of Linux fleet health checks, disk/workload audits and stateful alerts. |
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | Fictional enterprise network design written as architecture-as-code and checked by an automated validator in CI. |
 | [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | A sanitized historical reconstruction of iKuai homelab automation with router API integration, guarded connection cleanup, WAN/PPPoE/LAN monitoring, and stateful alert/recovery tracking. |
