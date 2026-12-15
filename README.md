@@ -154,15 +154,15 @@ Other repositories are sanitized reconstructions of systems that previously ran 
   </picture>
 </p>
 
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>17 commits · 15 PRs</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>13 commits · 15 PRs</sub>
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>9 commits · 11 PRs</sub>
-- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>7 commits · 7 PRs</sub>
-- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>6 commits · 7 PRs</sub>
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>36 commits · 27 PRs</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>17 commits · 17 PRs</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>17 commits · 14 PRs</sub>
+- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>7 commits · 7 PRs</sub>
+- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>7 commits · 6 PRs</sub>
 - **[SecureView](https://github.com/Waldo0926/SecureView)** · Four-person Final Year Project: encrypted file sharing in the browser. Commits to the private team repo are counted here. <sub>5 commits · 5 PRs</sub>
-- 9 other private repos
+- 10 other private repos
 
-<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-14.</sub>
+<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-15.</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ### 3D Contribution Graph
