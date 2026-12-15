@@ -54,7 +54,7 @@
 </p>
 
 <details>
-<summary><strong>另外 27 个课程衍生与独立项目（按方向分组）</strong></summary>
+<summary><strong>另外 28 个课程衍生与独立项目（按方向分组）</strong></summary>
 <br />
 
 #### 学生工具、库与网页应用
@@ -71,6 +71,7 @@
 
 | 项目 | 做的是什么 |
 | --- | --- |
+| [ops-postmortems](https://github.com/Waldo0926/ops-postmortems) | 实习期间真实 Linux 服务器故障的脱敏复盘：nftables 误拦 IPv6 NDP、路由器重启后现场传感器离线、GPU 视频批处理逐帧核对后回滚，CI 会拦下真实 IP、域名和名字。 |
 | [edge-fleet-ops-automation](https://github.com/Waldo0926/edge-fleet-ops-automation) | 早期 Linux 边缘节点集群巡检、磁盘健康与状态化告警工具的脱敏历史重构版。 |
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | 虚构企业的网络安全设计，写成 architecture-as-code，由 CI 里的校验器自动检查。 |
 | [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | 基于爱快路由器 API 的家庭实验室网络自动化历史重构：受控连接清理、WAN/PPPoE/LAN 监控与状态化告警/恢复追踪。 |
