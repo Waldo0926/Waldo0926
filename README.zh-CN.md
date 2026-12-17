@@ -155,15 +155,15 @@
   </picture>
 </p>
 
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · 中英双语工程博客与公开项目归档（Jekyll）。 <sub>43 次提交 · 33 个 PR</sub>
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · 中英双语工程博客与公开项目归档（Jekyll）。 <sub>43 次提交 · 32 个 PR</sub>
 - **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · 马莫百科微信与 Monash Hub 问答机器人：规则优先，大模型只摘原文，答不上转人工。 <sub>21 次提交 · 20 个 PR</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · 给 Monash 学生用的课程、学位和官方政策检索网站，已上线。 <sub>20 次提交 · 17 个 PR</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · 给 Monash 学生用的课程、学位和官方政策检索网站，已上线。 <sub>21 次提交 · 17 个 PR</sub>
 - **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · 把 Moodle、Ed 与 OnTrack 接到 Claude、ChatGPT、Cursor 或 Hermes 的本地 MCP 服务和命令行工具。 <sub>9 次提交 · 8 个 PR</sub>
 - **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Monash 学生工具的中英文 Astro Starlight 安装与使用指南。 <sub>7 次提交 · 7 个 PR</sub>
 - **[SecureView](https://github.com/Waldo0926/SecureView)** · 四人毕业设计，浏览器端加密的文件共享平台。私有团队仓库的提交也算在这里。 <sub>5 次提交 · 5 个 PR</sub>
 - 另外 10 个私有仓库
 
-<sub>统计各仓库默认分支上的提交和我开的 PR，包括私有仓库。由 GitHub Actions 每天更新，上次更新 2026-12-16。</sub>
+<sub>统计各仓库默认分支上的提交和我开的 PR，包括私有仓库。由 GitHub Actions 每天更新，上次更新 2026-12-17。</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ### 3D 贡献日历
