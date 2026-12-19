@@ -10,7 +10,7 @@
 
 在 Monash University莫纳什大学读计算机科学（算法与软件方向）。平时做学生工具、后端、安全项目，也折腾 Linux 服务器。其他仓库还有算法、数据、网络和早期课程实验。
 
-开发过程、遇到的问题和解决办法写在[我的博客](https://blog.secureview.tech/zh/)；想把公开项目一次看完，可以去[项目归档](https://blog.secureview.tech/zh/projects/)。
+开发过程、遇到的问题和解决办法写在[我的博客](https://sxwen.com/zh/)；想把公开项目一次看完，可以去[项目归档](https://sxwen.com/zh/projects/)。
 
 ## 精选项目
 
@@ -43,7 +43,7 @@
 
 </details>
 
-**[读博客](https://blog.secureview.tech/zh/)** · **[看全部项目](https://blog.secureview.tech/zh/projects/)** · **[学生工具指南](https://docs.secureview.tech/zh-cn/)** · **[Monash Study Kit (PyPI)](https://pypi.org/project/monash-study-kit/)** · **[quotegate (PyPI)](https://pypi.org/project/quotegate/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
+**[读博客](https://sxwen.com/zh/)** · **[看全部项目](https://sxwen.com/zh/projects/)** · **[学生工具指南](https://docs.secureview.tech/zh-cn/)** · **[Monash Study Kit (PyPI)](https://pypi.org/project/monash-study-kit/)** · **[quotegate (PyPI)](https://pypi.org/project/quotegate/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
 
 ## 更多项目
 
@@ -76,7 +76,7 @@
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | 虚构企业的网络安全设计，写成 architecture-as-code，由 CI 里的校验器自动检查。 |
 | [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | 基于爱快路由器 API 的家庭实验室网络自动化历史重构：受控连接清理、WAN/PPPoE/LAN 监控与状态化告警/恢复追踪。 |
 | [wifi-site-survey-analysis](https://github.com/Waldo0926/wifi-site-survey-analysis) | 隐私安全的 Wi-Fi 现场勘测分析：RSSI、信道使用、物理 AP 去重漫游分析与可复现 Python 可视化。 |
-| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | 中英双语工程博客与公开项目归档，基于 Jekyll、GitHub Pages 与 VPS 自动同步（[网站](https://blog.secureview.tech/zh/)）。 |
+| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | 中英双语工程博客与公开项目归档，基于 Jekyll、GitHub Pages 与 VPS 自动同步（[网站](https://sxwen.com/zh/)）。 |
 | [uptime](https://github.com/Waldo0926/uptime) | 个人公开服务的自动状态监控与在线状态页（[状态页](https://waldo0926.github.io/uptime/)）。 |
 
 #### 算法、数据结构与底层编程
@@ -131,7 +131,7 @@
   <a href="mailto:swen0027@student.monash.edu"><img src="https://img.shields.io/badge/%E5%AD%A6%E6%A0%A1%E9%82%AE%E7%AE%B1-swen0027%40student.monash.edu-006DAE?style=for-the-badge&logo=gmail&logoColor=white" alt="学校邮箱" /></a>
   <a href="https://www.linkedin.com/in/shuoxun-wen/"><img src="https://img.shields.io/badge/LinkedIn-Shuoxun%20Wen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <br />
-  <a href="https://blog.secureview.tech/zh/"><img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-blog.secureview.tech-222222?style=for-the-badge&logo=jekyll&logoColor=white" alt="博客" /></a>
+  <a href="https://sxwen.com/zh/"><img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-sxwen.com-222222?style=for-the-badge&logo=jekyll&logoColor=white" alt="博客" /></a>
   <a href="https://docs.secureview.tech/zh-cn/"><img src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7%E6%8C%87%E5%8D%97-docs.secureview.tech-1e5eff?style=for-the-badge&logo=astro&logoColor=white" alt="工具指南" /></a>
   <a href="https://u.wechat.com/MF78QB01Ooq7L9GHgP8kzJ4?s=4"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-WenSX0926-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信" /></a>
 </p>
