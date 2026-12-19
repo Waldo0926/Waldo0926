@@ -10,7 +10,7 @@
 
 I study **Computer Science (Algorithms & Software) at Monash University**. I build tools for students, work on backend and security projects, and tinker with Linux and self-hosted services. My other repositories cover algorithms, data, networking and earlier coursework.
 
-I write about the engineering decisions and the things that went wrong on my **[blog](https://blog.secureview.tech)**. The **[project archive](https://blog.secureview.tech/projects/)** has a shorter description of each public repository.
+I write about the engineering decisions and the things that went wrong on my **[blog](https://sxwen.com)**. The **[project archive](https://sxwen.com/projects/)** has a shorter description of each public repository.
 
 ## Selected Projects
 
@@ -43,7 +43,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 </details>
 
-**[Read the blog](https://blog.secureview.tech)** · **[Browse the full project archive](https://blog.secureview.tech/projects/)** · **[Tool guides](https://docs.secureview.tech)** · **[Monash Study Kit on PyPI](https://pypi.org/project/monash-study-kit/)** · **[quotegate on PyPI](https://pypi.org/project/quotegate/)** · **[Service status](https://waldo0926.github.io/uptime/)**
+**[Read the blog](https://sxwen.com)** · **[Browse the full project archive](https://sxwen.com/projects/)** · **[Tool guides](https://docs.secureview.tech)** · **[Monash Study Kit on PyPI](https://pypi.org/project/monash-study-kit/)** · **[quotegate on PyPI](https://pypi.org/project/quotegate/)** · **[Service status](https://waldo0926.github.io/uptime/)**
 
 ## More Projects
 
@@ -76,7 +76,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | Fictional enterprise network design written as architecture-as-code and checked by an automated validator in CI. |
 | [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | A sanitized historical reconstruction of iKuai homelab automation with router API integration, guarded connection cleanup, WAN/PPPoE/LAN monitoring, and stateful alert/recovery tracking. |
 | [wifi-site-survey-analysis](https://github.com/Waldo0926/wifi-site-survey-analysis) | Privacy-safe Wi-Fi site survey analysis with RSSI, channel usage, and physical-AP-aware roaming overlap. |
-| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | Bilingual engineering blog and public project archive built with Jekyll, GitHub Pages and VPS sync ([live site](https://blog.secureview.tech)). |
+| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | Bilingual engineering blog and public project archive built with Jekyll, GitHub Pages and VPS sync ([live site](https://sxwen.com)). |
 | [uptime](https://github.com/Waldo0926/uptime) | Automated uptime monitor and status page for my public services ([status page](https://waldo0926.github.io/uptime/)). |
 
 #### Algorithms, Data Structures & Low-Level Programming
@@ -131,7 +131,7 @@ Other repositories are sanitized reconstructions of systems that previously ran 
   <a href="mailto:swen0027@student.monash.edu"><img src="https://img.shields.io/badge/Monash-swen0027%40student.monash.edu-006DAE?style=for-the-badge&logo=gmail&logoColor=white" alt="Monash email" /></a>
   <a href="https://www.linkedin.com/in/shuoxun-wen/"><img src="https://img.shields.io/badge/LinkedIn-Shuoxun%20Wen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <br />
-  <a href="https://blog.secureview.tech/"><img src="https://img.shields.io/badge/Blog-blog.secureview.tech-222222?style=for-the-badge&logo=jekyll&logoColor=white" alt="Blog" /></a>
+  <a href="https://sxwen.com/"><img src="https://img.shields.io/badge/Blog-sxwen.com-222222?style=for-the-badge&logo=jekyll&logoColor=white" alt="Blog" /></a>
   <a href="https://docs.secureview.tech/"><img src="https://img.shields.io/badge/Docs-docs.secureview.tech-1e5eff?style=for-the-badge&logo=astro&logoColor=white" alt="Tool guides" /></a>
   <a href="https://u.wechat.com/MF78QB01Ooq7L9GHgP8kzJ4?s=4"><img src="https://img.shields.io/badge/WeChat-WenSX0926-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat" /></a>
 </p>
