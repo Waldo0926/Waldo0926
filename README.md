@@ -8,23 +8,23 @@
   <a href="https://github.com/Waldo0926"><img src="https://img.shields.io/badge/Location-Malaysia%20%2F%20China-2563eb?style=for-the-badge" alt="Location - Malaysia / China" /></a>
 </p>
 
-I study **Computer Science (Algorithms & Software) at Monash University**. I build tools for students, work on backend and security projects, and tinker with Linux and self-hosted services. My other repositories cover algorithms, data, networking and earlier coursework.
+I study **Computer Science (Algorithms & Software) at Monash University Malaysia**. My recent work focuses on trustworthy LLM question answering: verbatim grounded answers, abstention, human-reviewed knowledge updates, and LLM evaluation reliability. I also build student tools, backend services, and self-hosted Linux systems. Open to RA and research collaboration.
 
 I write about the engineering decisions and the things that went wrong on my **[blog](https://sxwen.com)**. The **[project archive](https://sxwen.com/projects/)** has a shorter description of each public repository.
 
 ## Selected Projects
 
 <p align="center">
-  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/en/monash-hub.svg?v=5" width="47%" alt="Monash Hub" /></a>
-  <a href="https://github.com/Waldo0926/SecureView"><img src="./assets/profile-cards/en/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
-  <br /><br />
-  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/en/monash-study-kit.svg?v=7" width="47%" alt="Monash Study Kit" /></a>
   <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/en/mumguide-wechat-bot.svg?v=3" width="47%" alt="MUMGuide Q&A Bot" /></a>
-  <br /><br />
   <a href="https://github.com/Waldo0926/quotegate"><img src="./assets/profile-cards/en/quotegate.svg?v=1" width="47%" alt="quotegate" /></a>
-  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/en/isolated-local-ai-gateway.svg?v=3" width="47%" alt="Isolated Local AI Gateway" /></a>
   <br /><br />
+  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/en/monash-hub.svg?v=5" width="47%" alt="Monash Hub" /></a>
+  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/en/monash-study-kit.svg?v=7" width="47%" alt="Monash Study Kit" /></a>
+  <br /><br />
+  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/en/isolated-local-ai-gateway.svg?v=3" width="47%" alt="Isolated Local AI Gateway" /></a>
   <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/en/personal-infra-dr-suite.svg?v=2" width="47%" alt="Personal Infra DR Suite" /></a>
+  <br /><br />
+  <a href="https://github.com/Waldo0926/SecureView"><img src="./assets/profile-cards/en/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/en/attendance-helper.svg?v=2" width="47%" alt="Monash Attendance Helper" /></a>
 </p>
 
@@ -32,13 +32,13 @@ I write about the engineering decisions and the things that went wrong on my **[
 <summary><strong>Project details, live links &amp; packages</strong></summary>
 <br />
 
-- **[Monash Hub](https://monashhub.secureview.tech)**: look up Monash units, plan a degree, calculate WAM/GPA, check key dates and Malaysia tuition fees, and read official guides with the source next to each answer ([code](https://github.com/Waldo0926/monash-hub)).
-- **[SecureView](https://github.com/Waldo0926/SecureView)**: encrypted file sharing, integrity verification, deterministic security agent and audit trails, built with our four-person FYP team ([website](https://secureview.tech), [team repo](https://github.com/jsonrar/fyp-secure-file-platform)).
-- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**: published on [PyPI](https://pypi.org/project/monash-study-kit/): your AI app reads your own Moodle, Ed and OnTrack/Doubtfire, with full-text search, budgeted unit context packs (`<untrusted_content>` boundaries), whole-unit exports, `monash connect hermes` and `monash semester` `.ics` views. Local library auth (`1.23`), school mail, attendance and OnTrack writes are optional and confirm before anything is written ([guide](https://docs.sxwen.com/study-kit/)).
-- **[MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot)**: Chinese Q&A for 马莫百科 on WeChat, the official account and Monash Hub, with speculative retrieval, remote GPU reranking, source links and a quote-checking fallback.
+- **[MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot)**: Chinese Q&A for 马莫百科 on WeChat, the official account and Monash Hub, with speculative retrieval, remote GPU reranking, source links and a quote-checking fallback (1,177-question evaluation: 83% answerable accuracy, 87% unanswerable abstention).
 - **[quotegate](https://github.com/Waldo0926/quotegate)**: zero-dependency Python library on [PyPI](https://pypi.org/project/quotegate/) extracted from MUMGuide Q&A Bot: enforces verbatim quote-only LLM responses verified against source passages in code.
+- **[Monash Hub](https://monashhub.secureview.tech)**: look up Monash units, plan a degree, calculate WAM/GPA, check key dates and Malaysia tuition fees, and read official guides with the source next to each answer ([code](https://github.com/Waldo0926/monash-hub)).
+- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**: published on [PyPI](https://pypi.org/project/monash-study-kit/): your AI app reads your own Moodle, Ed and OnTrack/Doubtfire, with full-text search, budgeted unit context packs (`<untrusted_content>` boundaries), whole-unit exports, `monash connect hermes` and `monash semester` `.ics` views. Local library auth (`1.23`), school mail, attendance and OnTrack writes are optional and confirm before anything is written ([guide](https://docs.sxwen.com/study-kit/)).
 - **[Isolated Local AI Gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)**: user-level Ollama isolation, 11-model 20 GB VRAM benchmark, lazy-loaded `bge-m3`/reranker GPU server with idle unload, and a `nologin` reverse SSH tunnel.
 - **[Personal Infra DR Suite](https://github.com/Waldo0926/personal-infra-dr-suite)**: pull-based 3-2-1 off-site PostgreSQL and online SQLite backups, gzip/integrity checks, Uptime Kuma, Immich and GitHub cold-mirror templates.
+- **[SecureView](https://github.com/Waldo0926/SecureView)**: encrypted file sharing, integrity verification, deterministic security agent and audit trails, built with our four-person FYP team ([website](https://secureview.tech), [team repo](https://github.com/jsonrar/fyp-secure-file-platform)).
 - **[Monash Attendance Helper](https://github.com/Waldo0926/monash-attendance-reminder)**: Chrome extension that finds attendance codes via local OCR; the student confirms any submission. On the [Chrome Web Store](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd).
 
 </details>
@@ -76,7 +76,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | Fictional enterprise network design written as architecture-as-code and checked by an automated validator in CI. |
 | [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | A sanitized historical reconstruction of iKuai homelab automation with router API integration, guarded connection cleanup, WAN/PPPoE/LAN monitoring, and stateful alert/recovery tracking. |
 | [wifi-site-survey-analysis](https://github.com/Waldo0926/wifi-site-survey-analysis) | Privacy-safe Wi-Fi site survey analysis with RSSI, channel usage, and physical-AP-aware roaming overlap. |
-| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | Bilingual engineering blog and public project archive built with Jekyll, GitHub Pages and VPS sync ([live site](https://sxwen.com)). |
+| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | Bilingual engineering blog and public project archive built with Jekyll and served on Cloudflare Pages ([live site](https://sxwen.com)). |
 | [uptime](https://github.com/Waldo0926/uptime) | Automated uptime monitor and status page for my public services ([status page](https://waldo0926.github.io/uptime/)). |
 
 #### Algorithms, Data Structures & Low-Level Programming
@@ -114,7 +114,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 ## Technical Focus
 
-`Python` · `TypeScript` · `C++` · `MCP` · `Ollama` · `RAG` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `Astro` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `Network Security` · `Infrastructure Automation` · `GitHub Actions`
+`Python` · `TypeScript` · `C++` · `MCP` · `Ollama` · `RAG` · `LLM Evaluation` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `Astro` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `Network Security` · `Infrastructure Automation` · `GitHub Actions`
 
 ## Portfolio Notes
 
