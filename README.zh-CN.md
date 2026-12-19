@@ -8,23 +8,23 @@
   <a href="https://github.com/Waldo0926"><img src="https://img.shields.io/badge/%E5%B8%B8%E9%A9%BB-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%20%2F%20%E4%B8%AD%E5%9B%BD-2563eb?style=for-the-badge" alt="常驻 马来西亚 / 中国" /></a>
 </p>
 
-在 Monash University莫纳什大学读计算机科学（算法与软件方向）。平时做学生工具、后端、安全项目，也折腾 Linux 服务器。其他仓库还有算法、数据、网络和早期课程实验。
+在 **Monash University Malaysia** 读计算机科学（算法与软件方向）。最近主要关注可信大模型问答：原文可核验的回答、该拒答时拒答、人工审核把关下的知识库更新与过期检测，以及LLM评测可靠性。平时也做学生工具、后端服务和Linux自托管运维，欢迎研究合作与RA机会。
 
 开发过程、遇到的问题和解决办法写在[我的博客](https://sxwen.com/zh/)；想把公开项目一次看完，可以去[项目归档](https://sxwen.com/zh/projects/)。
 
 ## 精选项目
 
 <p align="center">
-  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/zh/monash-hub.svg?v=5" width="47%" alt="Monash Hub" /></a>
-  <a href="https://github.com/Waldo0926/SecureView"><img src="./assets/profile-cards/zh/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
-  <br /><br />
-  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/zh/monash-study-kit.svg?v=7" width="47%" alt="Monash Study Kit" /></a>
   <a href="https://github.com/Waldo0926/wechat-bot"><img src="./assets/profile-cards/zh/mumguide-wechat-bot.svg?v=3" width="47%" alt="马莫百科问答机器人" /></a>
-  <br /><br />
   <a href="https://github.com/Waldo0926/quotegate"><img src="./assets/profile-cards/zh/quotegate.svg?v=1" width="47%" alt="quotegate" /></a>
-  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/zh/isolated-local-ai-gateway.svg?v=3" width="47%" alt="独立本地大模型网关" /></a>
   <br /><br />
+  <a href="https://github.com/Waldo0926/monash-hub"><img src="./assets/profile-cards/zh/monash-hub.svg?v=5" width="47%" alt="Monash Hub" /></a>
+  <a href="https://github.com/Waldo0926/monash-study-kit"><img src="./assets/profile-cards/zh/monash-study-kit.svg?v=7" width="47%" alt="Monash Study Kit" /></a>
+  <br /><br />
+  <a href="https://github.com/Waldo0926/isolated-local-ai-gateway"><img src="./assets/profile-cards/zh/isolated-local-ai-gateway.svg?v=3" width="47%" alt="独立本地大模型网关" /></a>
   <a href="https://github.com/Waldo0926/personal-infra-dr-suite"><img src="./assets/profile-cards/zh/personal-infra-dr-suite.svg?v=2" width="47%" alt="个人跨机房灾备套件" /></a>
+  <br /><br />
+  <a href="https://github.com/Waldo0926/SecureView"><img src="./assets/profile-cards/zh/secureview.svg?v=4" width="47%" alt="SecureView" /></a>
   <a href="https://github.com/Waldo0926/monash-attendance-reminder"><img src="./assets/profile-cards/zh/attendance-helper.svg?v=2" width="47%" alt="Monash 签到助手" /></a>
 </p>
 
@@ -32,13 +32,13 @@
 <summary><strong>展开查看各项目详情、在线链接与发布包</strong></summary>
 <br />
 
-- **[Monash Hub](https://monashhub.secureview.tech)**：查课程、排学位计划、算 WAM/GPA，还有重要日期、马来西亚学费和带出处的官方资料（[代码](https://github.com/Waldo0926/monash-hub)）
-- **[SecureView](https://github.com/Waldo0926/SecureView)**：我们四人毕业设计的加密文件分享平台，含浏览器端加密、完整性校验、只读安全 Agent 与审计链（[网站](https://secureview.tech)，[团队仓库](https://github.com/jsonrar/fyp-secure-file-platform)）
-- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：已发布到 [PyPI](https://pypi.org/project/monash-study-kit/)，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、按Token预算打包课程上下文（含 `<untrusted_content>` 数据边界）、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；本地资料库鉴权（`1.23`）、学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.sxwen.com/zh-cn/study-kit/)）
-- **[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)**：在微信、公众号和 Monash Hub 网页上回答学生问题并附来源，含投机检索、远程 GPU 重排与只摘原文核验
+- **[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)**：在微信、公众号和 Monash Hub 网页上回答学生问题并附来源，含投机检索、远程 GPU 重排与只摘原文核验（1,177题评测可答准确率83%、不可答拒答率87%）
 - **[quotegate](https://github.com/Waldo0926/quotegate)**：从马莫百科问答机器人拆出的零依赖 Python 库（已上架 [PyPI](https://pypi.org/project/quotegate/)），强制大模型只输出原句引用并用代码逐字校验
+- **[Monash Hub](https://monashhub.secureview.tech)**：查课程、排学位计划、算 WAM/GPA，还有重要日期、马来西亚学费和带出处的官方资料（[代码](https://github.com/Waldo0926/monash-hub)）
+- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：已发布到 [PyPI](https://pypi.org/project/monash-study-kit/)，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、按Token预算打包课程上下文（含 `<untrusted_content>` 数据边界）、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；本地资料库鉴权（`1.23`）、学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.sxwen.com/zh-cn/study-kit/)）
 - **[独立本地大模型网关](https://github.com/Waldo0926/isolated-local-ai-gateway)**：用户级隔离 Ollama、20 GB 显存 11 模型实测、空闲自动释放的 `bge-m3`/重排 GPU 微服务与无 Shell 反向 SSH 隧道
 - **[个人跨机房灾备套件](https://github.com/Waldo0926/personal-infra-dr-suite)**：拉取式 3-2-1 异地 PostgreSQL 与 SQLite 在线快照备份、gzip 与完整性校验、Uptime Kuma、Immich 与 GitHub 冷备模板
+- **[SecureView](https://github.com/Waldo0926/SecureView)**：我们四人毕业设计的加密文件分享平台，含浏览器端加密、完整性校验、只读安全 Agent 与审计链（[网站](https://secureview.tech)，[团队仓库](https://github.com/jsonrar/fyp-secure-file-platform)）
 - **[Monash 签到助手](https://github.com/Waldo0926/monash-attendance-reminder)**：通过本地 OCR 查签到码，学生自行确认提交，已上架 [Chrome 应用商店](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd?hl=zh-CN)
 
 </details>
@@ -76,7 +76,7 @@
 | [enterprise-network-security-architecture](https://github.com/Waldo0926/enterprise-network-security-architecture) | 虚构企业的网络安全设计，写成 architecture-as-code，由 CI 里的校验器自动检查。 |
 | [homelab-network-automation](https://github.com/Waldo0926/homelab-network-automation) | 基于爱快路由器 API 的家庭实验室网络自动化历史重构：受控连接清理、WAN/PPPoE/LAN 监控与状态化告警/恢复追踪。 |
 | [wifi-site-survey-analysis](https://github.com/Waldo0926/wifi-site-survey-analysis) | 隐私安全的 Wi-Fi 现场勘测分析：RSSI、信道使用、物理 AP 去重漫游分析与可复现 Python 可视化。 |
-| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | 中英双语工程博客与公开项目归档，基于 Jekyll、GitHub Pages 与 VPS 自动同步（[网站](https://sxwen.com/zh/)）。 |
+| [waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io) | 中英双语工程博客与公开项目归档，基于 Jekyll 构建并托管在 Cloudflare Pages（[网站](https://sxwen.com/zh/)）。 |
 | [uptime](https://github.com/Waldo0926/uptime) | 个人公开服务的自动状态监控与在线状态页（[状态页](https://waldo0926.github.io/uptime/)）。 |
 
 #### 算法、数据结构与底层编程
@@ -114,7 +114,7 @@
 
 ## 技术方向
 
-`Python` · `TypeScript` · `C++` · `MCP` · `Ollama` · `RAG` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `Astro` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `网络安全` · `基础设施自动化` · `GitHub Actions`
+`Python` · `TypeScript` · `C++` · `MCP` · `Ollama` · `RAG` · `LLM 评测` · `FastAPI` · `aiohttp` · `Vue` · `Nuxt` · `Astro` · `PostgreSQL` · `MySQL` · `SQLite` · `pytest` · `Playwright` · `Docker` · `Linux` · `Nginx` · `RxJS` · `网络安全` · `基础设施自动化` · `GitHub Actions`
 
 ## 作品集说明
 
