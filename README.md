@@ -8,7 +8,7 @@
   <a href="https://github.com/Waldo0926"><img src="https://img.shields.io/badge/Location-Malaysia%20%2F%20China-2563eb?style=for-the-badge" alt="Location - Malaysia / China" /></a>
 </p>
 
-I study **Computer Science (Algorithms & Software) at Monash University Malaysia**. My recent work focuses on trustworthy LLM question answering: verbatim grounded answers, abstention, human-reviewed knowledge updates, and LLM evaluation reliability. I also build student tools, backend services, and self-hosted Linux systems. Open to RA and research collaboration.
+I study **Computer Science (Algorithms & Software) at Monash University**. My recent work focuses on trustworthy LLM question answering: verbatim grounded answers, abstention, human-reviewed knowledge updates, and LLM evaluation reliability. I also build student tools, backend services, and self-hosted Linux systems. Open to RA and research collaboration.
 
 I write about the engineering decisions and the things that went wrong on my **[blog](https://sxwen.com)**. The **[project archive](https://sxwen.com/projects/)** has a shorter description of each public repository.
 
