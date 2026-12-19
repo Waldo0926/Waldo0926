@@ -34,7 +34,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 - **[Monash Hub](https://monashhub.secureview.tech)**: look up Monash units, plan a degree, calculate WAM/GPA, check key dates and Malaysia tuition fees, and read official guides with the source next to each answer ([code](https://github.com/Waldo0926/monash-hub)).
 - **[SecureView](https://github.com/Waldo0926/SecureView)**: encrypted file sharing, integrity verification, deterministic security agent and audit trails, built with our four-person FYP team ([website](https://secureview.tech), [team repo](https://github.com/jsonrar/fyp-secure-file-platform)).
-- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**: published on [PyPI](https://pypi.org/project/monash-study-kit/): your AI app reads your own Moodle, Ed and OnTrack/Doubtfire, with full-text search, budgeted unit context packs (`<untrusted_content>` boundaries), whole-unit exports, `monash connect hermes` and `monash semester` `.ics` views. Local library auth (`1.23`), school mail, attendance and OnTrack writes are optional and confirm before anything is written ([guide](https://docs.secureview.tech/study-kit/)).
+- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**: published on [PyPI](https://pypi.org/project/monash-study-kit/): your AI app reads your own Moodle, Ed and OnTrack/Doubtfire, with full-text search, budgeted unit context packs (`<untrusted_content>` boundaries), whole-unit exports, `monash connect hermes` and `monash semester` `.ics` views. Local library auth (`1.23`), school mail, attendance and OnTrack writes are optional and confirm before anything is written ([guide](https://docs.sxwen.com/study-kit/)).
 - **[MUMGuide Q&A Bot](https://github.com/Waldo0926/wechat-bot)**: Chinese Q&A for 马莫百科 on WeChat, the official account and Monash Hub, with speculative retrieval, remote GPU reranking, source links and a quote-checking fallback.
 - **[quotegate](https://github.com/Waldo0926/quotegate)**: zero-dependency Python library on [PyPI](https://pypi.org/project/quotegate/) extracted from MUMGuide Q&A Bot: enforces verbatim quote-only LLM responses verified against source passages in code.
 - **[Isolated Local AI Gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)**: user-level Ollama isolation, 11-model 20 GB VRAM benchmark, lazy-loaded `bge-m3`/reranker GPU server with idle unload, and a `nologin` reverse SSH tunnel.
@@ -43,7 +43,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 </details>
 
-**[Read the blog](https://sxwen.com)** · **[Browse the full project archive](https://sxwen.com/projects/)** · **[Tool guides](https://docs.secureview.tech)** · **[Monash Study Kit on PyPI](https://pypi.org/project/monash-study-kit/)** · **[quotegate on PyPI](https://pypi.org/project/quotegate/)** · **[Service status](https://waldo0926.github.io/uptime/)**
+**[Read the blog](https://sxwen.com)** · **[Browse the full project archive](https://sxwen.com/projects/)** · **[Tool guides](https://docs.sxwen.com)** · **[Monash Study Kit on PyPI](https://pypi.org/project/monash-study-kit/)** · **[quotegate on PyPI](https://pypi.org/project/quotegate/)** · **[Service status](https://waldo0926.github.io/uptime/)**
 
 ## More Projects
 
@@ -61,7 +61,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 
 | Project | What it does |
 | --- | --- |
-| [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Bilingual Astro Starlight install and usage guides for the Monash student tools, written so a student can hand the page to their AI ([live site](https://docs.secureview.tech)). |
+| [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Bilingual Astro Starlight install and usage guides for the Monash student tools, written so a student can hand the page to their AI ([live site](https://docs.sxwen.com)). |
 | [ed-web](https://github.com/Waldo0926/ed-web) | A privacy-first, client-side web app for fetching, organising, searching, summarising and one-click zipping Ed Discussion lessons and attachments, before [Monash Study Kit](https://github.com/Waldo0926/monash-study-kit). |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | Public demo of my exchange tracker on synthetic data ([live demo](https://waldo0926.github.io/monash-abroad-tracker-demo/)). The private system has crawled ~164 programs daily since August 2026, honouring `robots.txt`, with field-level change detection, a frozen previous-round comparison and hand-verified QS rankings. |
 | [monash-content-pipeline](https://github.com/Waldo0926/monash-content-pipeline) | Whitespace-normalized official-page diffing, source-grounded local LLM briefs, Gotenberg A4 PDF handbook compilation and Flux + Pillow cover generation. |
@@ -132,7 +132,7 @@ Other repositories are sanitized reconstructions of systems that previously ran 
   <a href="https://www.linkedin.com/in/shuoxun-wen/"><img src="https://img.shields.io/badge/LinkedIn-Shuoxun%20Wen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <br />
   <a href="https://sxwen.com/"><img src="https://img.shields.io/badge/Blog-sxwen.com-222222?style=for-the-badge&logo=jekyll&logoColor=white" alt="Blog" /></a>
-  <a href="https://docs.secureview.tech/"><img src="https://img.shields.io/badge/Docs-docs.secureview.tech-1e5eff?style=for-the-badge&logo=astro&logoColor=white" alt="Tool guides" /></a>
+  <a href="https://docs.sxwen.com/"><img src="https://img.shields.io/badge/Docs-docs.sxwen.com-1e5eff?style=for-the-badge&logo=astro&logoColor=white" alt="Tool guides" /></a>
   <a href="https://u.wechat.com/MF78QB01Ooq7L9GHgP8kzJ4?s=4"><img src="https://img.shields.io/badge/WeChat-WenSX0926-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat" /></a>
 </p>
 

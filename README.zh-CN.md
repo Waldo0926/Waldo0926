@@ -34,7 +34,7 @@
 
 - **[Monash Hub](https://monashhub.secureview.tech)**：查课程、排学位计划、算 WAM/GPA，还有重要日期、马来西亚学费和带出处的官方资料（[代码](https://github.com/Waldo0926/monash-hub)）
 - **[SecureView](https://github.com/Waldo0926/SecureView)**：我们四人毕业设计的加密文件分享平台，含浏览器端加密、完整性校验、只读安全 Agent 与审计链（[网站](https://secureview.tech)，[团队仓库](https://github.com/jsonrar/fyp-secure-file-platform)）
-- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：已发布到 [PyPI](https://pypi.org/project/monash-study-kit/)，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、按Token预算打包课程上下文（含 `<untrusted_content>` 数据边界）、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；本地资料库鉴权（`1.23`）、学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.secureview.tech/zh-cn/study-kit/)）
+- **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：已发布到 [PyPI](https://pypi.org/project/monash-study-kit/)，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、按Token预算打包课程上下文（含 `<untrusted_content>` 数据边界）、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；本地资料库鉴权（`1.23`）、学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.sxwen.com/zh-cn/study-kit/)）
 - **[马莫百科问答机器人](https://github.com/Waldo0926/wechat-bot)**：在微信、公众号和 Monash Hub 网页上回答学生问题并附来源，含投机检索、远程 GPU 重排与只摘原文核验
 - **[quotegate](https://github.com/Waldo0926/quotegate)**：从马莫百科问答机器人拆出的零依赖 Python 库（已上架 [PyPI](https://pypi.org/project/quotegate/)），强制大模型只输出原句引用并用代码逐字校验
 - **[独立本地大模型网关](https://github.com/Waldo0926/isolated-local-ai-gateway)**：用户级隔离 Ollama、20 GB 显存 11 模型实测、空闲自动释放的 `bge-m3`/重排 GPU 微服务与无 Shell 反向 SSH 隧道
@@ -43,7 +43,7 @@
 
 </details>
 
-**[读博客](https://sxwen.com/zh/)** · **[看全部项目](https://sxwen.com/zh/projects/)** · **[学生工具指南](https://docs.secureview.tech/zh-cn/)** · **[Monash Study Kit (PyPI)](https://pypi.org/project/monash-study-kit/)** · **[quotegate (PyPI)](https://pypi.org/project/quotegate/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
+**[读博客](https://sxwen.com/zh/)** · **[看全部项目](https://sxwen.com/zh/projects/)** · **[学生工具指南](https://docs.sxwen.com/zh-cn/)** · **[Monash Study Kit (PyPI)](https://pypi.org/project/monash-study-kit/)** · **[quotegate (PyPI)](https://pypi.org/project/quotegate/)** · **[网站运行状态](https://waldo0926.github.io/uptime/)**
 
 ## 更多项目
 
@@ -61,7 +61,7 @@
 
 | 项目 | 做的是什么 |
 | --- | --- |
-| [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Monash 学生工具的中英文 Astro Starlight 安装与使用指南，页面可直接交给 AI 自动安装（[网站](https://docs.secureview.tech/zh-cn/)）。 |
+| [monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs) | Monash 学生工具的中英文 Astro Starlight 安装与使用指南，页面可直接交给 AI 自动安装（[网站](https://docs.sxwen.com/zh-cn/)）。 |
 | [ed-web](https://github.com/Waldo0926/ed-web) | 隐私优先的纯前端 Ed Discussion 工具，用于抓取、整理、搜索、总结论坛并一键打包课程资料与正文附件，也是 [Monash Study Kit](https://github.com/Waldo0926/monash-study-kit) 的前身之一。 |
 | [monash-abroad-tracker-demo](https://github.com/Waldo0926/monash-abroad-tracker-demo) | 交换项目追踪器的公开演示版，用虚构数据（[在线演示](https://waldo0926.github.io/monash-abroad-tracker-demo/)）。私有正式系统自 2026 年 8 月起每天抓取约 164 个项目并遵守 `robots.txt`，支持字段级变化检测、与冻结的上一轮对比和人工核对的 QS 排名。 |
 | [monash-content-pipeline](https://github.com/Waldo0926/monash-content-pipeline) | 官方页面归一化变更检测、带出处的本地大模型摘要、Gotenberg A4 PDF 新生手册构建与 Flux + Pillow 封面生成。 |
@@ -132,7 +132,7 @@
   <a href="https://www.linkedin.com/in/shuoxun-wen/"><img src="https://img.shields.io/badge/LinkedIn-Shuoxun%20Wen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <br />
   <a href="https://sxwen.com/zh/"><img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-sxwen.com-222222?style=for-the-badge&logo=jekyll&logoColor=white" alt="博客" /></a>
-  <a href="https://docs.secureview.tech/zh-cn/"><img src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7%E6%8C%87%E5%8D%97-docs.secureview.tech-1e5eff?style=for-the-badge&logo=astro&logoColor=white" alt="工具指南" /></a>
+  <a href="https://docs.sxwen.com/zh-cn/"><img src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7%E6%8C%87%E5%8D%97-docs.sxwen.com-1e5eff?style=for-the-badge&logo=astro&logoColor=white" alt="工具指南" /></a>
   <a href="https://u.wechat.com/MF78QB01Ooq7L9GHgP8kzJ4?s=4"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-WenSX0926-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信" /></a>
 </p>
 
