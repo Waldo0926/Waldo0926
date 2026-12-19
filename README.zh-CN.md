@@ -8,7 +8,7 @@
   <a href="https://github.com/Waldo0926"><img src="https://img.shields.io/badge/%E5%B8%B8%E9%A9%BB-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%20%2F%20%E4%B8%AD%E5%9B%BD-2563eb?style=for-the-badge" alt="常驻 马来西亚 / 中国" /></a>
 </p>
 
-在 **Monash University Malaysia** 读计算机科学（算法与软件方向）。最近主要关注可信大模型问答：原文可核验的回答、该拒答时拒答、人工审核把关下的知识库更新与过期检测，以及LLM评测可靠性。平时也做学生工具、后端服务和Linux自托管运维，欢迎研究合作与RA机会。
+在 **Monash University** 读计算机科学（算法与软件方向）。最近主要关注可信大模型问答：原文可核验的回答、该拒答时拒答、人工审核把关下的知识库更新与过期检测，以及LLM评测可靠性。平时也做学生工具、后端服务和Linux自托管运维，欢迎研究合作与RA机会。
 
 开发过程、遇到的问题和解决办法写在[我的博客](https://sxwen.com/zh/)；想把公开项目一次看完，可以去[项目归档](https://sxwen.com/zh/projects/)。
 
