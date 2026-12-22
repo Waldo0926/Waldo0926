@@ -155,12 +155,12 @@ Other repositories are sanitized reconstructions of systems that previously ran 
   </picture>
 </p>
 
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>28 commits · 27 PRs</sub>
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>22 commits · 19 PRs</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>14 commits · 13 PRs</sub>
-- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>5 commits · 5 PRs</sub>
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>16 commits · 31 PRs</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>15 commits · 20 PRs</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>10 commits · 13 PRs</sub>
+- **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>3 commits · 5 PRs</sub>
+- **[uptime](https://github.com/Waldo0926/uptime)** · Public uptime monitor and status page for my live services. <sub>3 commits · 2 PRs</sub>
 - **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>2 commits · 3 PRs</sub>
-- **[quotegate](https://github.com/Waldo0926/quotegate)** · Zero-dependency Python library that verifies LLM-quoted sentences against source passages before sending <sub>2 commits · 3 PRs</sub>
 - 10 other private repos
 
 <sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-22.</sub>
