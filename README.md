@@ -156,14 +156,14 @@ Other repositories are sanitized reconstructions of systems that previously ran 
 </p>
 
 - **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>23 commits · 19 PRs</sub>
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>20 commits · 16 PRs</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>15 commits · 13 PRs</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>13 commits · 17 PRs</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>13 commits · 12 PRs</sub>
 - **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>4 commits · 3 PRs</sub>
 - **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>3 commits · 3 PRs</sub>
 - **[uptime](https://github.com/Waldo0926/uptime)** · Public uptime monitor and status page for my live services. <sub>3 commits · 2 PRs</sub>
-- 11 other private repos
+- 10 other private repos
 
-<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-23.</sub>
+<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-24.</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ### 3D Contribution Graph
