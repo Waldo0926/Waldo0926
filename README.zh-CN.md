@@ -155,15 +155,15 @@
   </picture>
 </p>
 
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · 中英双语工程博客与公开项目归档（Jekyll）。 <sub>23 次提交 · 19 个 PR</sub>
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · 马莫百科微信与 Monash Hub 问答机器人：规则优先，大模型只摘原文，答不上转人工。 <sub>13 次提交 · 17 个 PR</sub>
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · 给 Monash 学生用的课程、学位和官方政策检索网站，已上线。 <sub>13 次提交 · 12 个 PR</sub>
-- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Monash 学生工具的中英文 Astro Starlight 安装与使用指南。 <sub>4 次提交 · 3 个 PR</sub>
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · 中英双语工程博客与公开项目归档（Jekyll）。 <sub>26 次提交 · 21 个 PR</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · 给 Monash 学生用的课程、学位和官方政策检索网站，已上线。 <sub>20 次提交 · 13 个 PR</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · 马莫百科微信与 Monash Hub 问答机器人：规则优先，大模型只摘原文，答不上转人工。 <sub>13 次提交 · 11 个 PR</sub>
+- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Monash 学生工具的中英文 Astro Starlight 安装与使用指南。 <sub>6 次提交 · 5 个 PR</sub>
 - **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · 把 Moodle、Ed 与 OnTrack 接到 Claude、ChatGPT、Cursor 或 Hermes 的本地 MCP 服务和命令行工具。 <sub>3 次提交 · 3 个 PR</sub>
 - **[uptime](https://github.com/Waldo0926/uptime)** · 个人公开服务的在线状态监控页。 <sub>3 次提交 · 2 个 PR</sub>
-- 另外 10 个私有仓库
+- 另外 11 个私有仓库
 
-<sub>统计各仓库默认分支上的提交和我开的 PR，包括私有仓库。由 GitHub Actions 每天更新，上次更新 2026-12-24。</sub>
+<sub>统计各仓库默认分支上的提交和我开的 PR，包括私有仓库。由 GitHub Actions 每天更新，上次更新 2026-12-25。</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ### 3D 贡献日历
