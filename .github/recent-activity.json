@@ -62,6 +62,18 @@
     "Waldo0926/uptime": {
       "en": "Public uptime monitor and status page for my live services.",
       "zh": "个人公开服务的在线状态监控页。"
+    },
+    "Waldo0926/quotegate": {
+      "en": "Zero-dependency Python library enforcing verbatim quote-only LLM responses verified in code.",
+      "zh": "零依赖 Python 库，用代码逐字校验大模型是否只输出原句引用。"
+    },
+    "Waldo0926/ops-postmortems": {
+      "en": "Sanitized Linux, networking and GPU incident postmortems with a CI leak checker.",
+      "zh": "脱敏后的 Linux、网络与 GPU 故障复盘，附带 CI 防泄露检查脚本。"
+    },
+    "Waldo0926/homelab-network-automation": {
+      "en": "Sanitized reconstruction of iKuai homelab router monitoring, connection cleanup and alerts.",
+      "zh": "爱快家庭实验室网络监控、受控连接清理与状态化告警的脱敏重构版。"
     }
   }
 }
