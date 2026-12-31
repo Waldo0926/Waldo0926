@@ -155,15 +155,15 @@ Other repositories are sanitized reconstructions of systems that previously ran 
   </picture>
 </p>
 
-- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>41 commits · 37 PRs</sub>
-- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>25 commits · 23 PRs</sub>
-- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>10 commits · 9 PRs</sub>
-- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>9 commits · 10 PRs</sub>
+- **[monash-hub](https://github.com/Waldo0926/monash-hub)** · Independent Monash student platform for course search, official information retrieval, study planning, WAM/GPA tools and community features. <sub>37 commits · 35 PRs</sub>
+- **[waldo0926.github.io](https://github.com/Waldo0926/waldo0926.github.io)** · Bilingual engineering blog and public project archive built with Jekyll. <sub>24 commits · 23 PRs</sub>
+- **[monash-tools-docs](https://github.com/Waldo0926/monash-tools-docs)** · Bilingual Astro Starlight install and usage guides for Monash student tools. <sub>7 commits · 9 PRs</sub>
+- **[wechat-bot](https://github.com/Waldo0926/wechat-bot)** · WeChat and Monash Hub Q&A bot: rules first, quote-only AI fallback, the rest to a human. <sub>6 commits · 6 PRs</sub>
 - **[monash-study-kit](https://github.com/Waldo0926/monash-study-kit)** · Local MCP server and CLI connecting Moodle, Ed and OnTrack to Claude, ChatGPT, Codex, Cursor or Hermes. <sub>5 commits · 5 PRs</sub>
 - **[ops-postmortems](https://github.com/Waldo0926/ops-postmortems)** · Sanitized write-ups of real Linux server incidents I debugged <sub>2 commits · 3 PRs</sub>
 - 16 other private repos
 
-<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-30.</sub>
+<sub>Commits on each repo's default branch and PRs I opened, private repos included. Updated daily by a GitHub Actions workflow, last run 2026-12-31.</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ### 3D Contribution Graph
