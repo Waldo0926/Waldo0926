@@ -38,7 +38,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 - **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**: published on [PyPI](https://pypi.org/project/monash-study-kit/): your AI app reads your own Moodle, Ed and OnTrack/Doubtfire, with full-text search, budgeted unit context packs (`<untrusted_content>` boundaries), whole-unit exports, `monash connect hermes` and `monash semester` `.ics` views. Local library auth (`1.23`), school mail, attendance and OnTrack writes are optional and confirm before anything is written ([guide](https://docs.sxwen.com/study-kit/)).
 - **[Isolated Local AI Gateway](https://github.com/Waldo0926/isolated-local-ai-gateway)**: user-level Ollama isolation, 11-model 20 GB VRAM benchmark, lazy-loaded `bge-m3`/reranker GPU server with idle unload, and a `nologin` reverse SSH tunnel.
 - **[Personal Infra DR Suite](https://github.com/Waldo0926/personal-infra-dr-suite)**: pull-based 3-2-1 off-site PostgreSQL and online SQLite backups, gzip/integrity checks, Uptime Kuma, Immich and GitHub cold-mirror templates.
-- **[SecureView](https://github.com/Waldo0926/SecureView)**: encrypted file sharing, integrity verification, deterministic security agent and audit trails, built with our four-person FYP team ([website](https://secureview.tech), [team repo](https://github.com/jsonrar/fyp-secure-file-platform)).
+- **[SecureView](https://github.com/Waldo0926/SecureView)**: encrypted file sharing, integrity verification, deterministic security agent and audit trails, built with our four-person FYP team ([website](https://secureview.tech), [team repo](https://github.com/jsonrar/fyp-secure-file-platform) (private)).
 - **[Monash Attendance Helper](https://github.com/Waldo0926/monash-attendance-reminder)**: Chrome extension that finds attendance codes via local OCR; the student confirms any submission. On the [Chrome Web Store](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd).
 
 </details>
@@ -50,7 +50,7 @@ I write about the engineering decisions and the things that went wrong on my **[
 ### Project Landscape
 
 <p align="center">
-  <img src="./assets/profile-overview/project-landscape-en.svg?v=11" width="100%" alt="Project landscape overview" />
+  <img src="./assets/profile-overview/project-landscape-en.svg?v=12" width="100%" alt="Project landscape overview" />
 </p>
 
 <details>

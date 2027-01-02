@@ -38,7 +38,7 @@
 - **[Monash Study Kit](https://github.com/Waldo0926/monash-study-kit)**：已发布到 [PyPI](https://pypi.org/project/monash-study-kit/)，让 AI 软件读你自己的 Moodle、Ed 与 OnTrack/Doubtfire，支持全文搜索、按Token预算打包课程上下文（含 `<untrusted_content>` 数据边界）、整门课资料导出、`monash connect hermes` 和 `monash semester` `.ics` 视图；本地资料库鉴权（`1.23`）、学校邮箱、考勤与 OnTrack 写入均为可选且写入前先确认（[指南](https://docs.sxwen.com/zh-cn/study-kit/)）
 - **[独立本地大模型网关](https://github.com/Waldo0926/isolated-local-ai-gateway)**：用户级隔离 Ollama、20 GB 显存 11 模型实测、空闲自动释放的 `bge-m3`/重排 GPU 微服务与无 Shell 反向 SSH 隧道
 - **[个人跨机房灾备套件](https://github.com/Waldo0926/personal-infra-dr-suite)**：拉取式 3-2-1 异地 PostgreSQL 与 SQLite 在线快照备份、gzip 与完整性校验、Uptime Kuma、Immich 与 GitHub 冷备模板
-- **[SecureView](https://github.com/Waldo0926/SecureView)**：我们四人毕业设计的加密文件分享平台，含浏览器端加密、完整性校验、只读安全 Agent 与审计链（[网站](https://secureview.tech)，[团队仓库](https://github.com/jsonrar/fyp-secure-file-platform)）
+- **[SecureView](https://github.com/Waldo0926/SecureView)**：我们四人毕业设计的加密文件分享平台，含浏览器端加密、完整性校验、只读安全 Agent 与审计链（[网站](https://secureview.tech)，[团队仓库](https://github.com/jsonrar/fyp-secure-file-platform) (private)）
 - **[Monash 签到助手](https://github.com/Waldo0926/monash-attendance-reminder)**：通过本地 OCR 查签到码，学生自行确认提交，已上架 [Chrome 应用商店](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd?hl=zh-CN)
 
 </details>
@@ -50,7 +50,7 @@
 ### 项目方向总览
 
 <p align="center">
-  <img src="./assets/profile-overview/project-landscape-zh.svg?v=11" width="100%" alt="项目方向总览" />
+  <img src="./assets/profile-overview/project-landscape-zh.svg?v=12" width="100%" alt="项目方向总览" />
 </p>
 
 <details>

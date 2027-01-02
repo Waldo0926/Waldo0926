@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img">
 <rect width="1200" height="980" rx="28" fill="#ffffff" stroke="#d0d7de" stroke-width="3"/>
 <text x="48" y="56" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="32" font-weight="800" fill="#1f2328">项目方向总览</text>
-<text x="48" y="88" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="16" fill="#59636e">32 个公开作品集项目一图总览，按四个工程方向均衡分组展示。</text>
+<text x="48" y="88" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="16" fill="#59636e">36 个公开作品集项目一图总览，按四个工程方向均衡分组展示。</text>
 <rect x="40" y="116" width="548" height="404" rx="22" fill="#eef2ff" stroke="#d0d7de" stroke-width="2"/>
 <rect x="62" y="136" width="8" height="30" rx="4" fill="#365fdc"/>
 <text x="82" y="158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="20" font-weight="800" fill="#1f2328">后端、全栈与学生工具</text>
@@ -56,8 +56,8 @@
 <text x="656" y="442" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="14.5" font-weight="700" fill="#1f2328">家庭实验室网络自动化</text>
 <text x="656" y="458" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="12.5" fill="#59636e">路由器 · WAN · PPPoE 自动化（历史重构）</text>
 <circle cx="640" cy="475" r="4" fill="#2c8a5d"/>
-<text x="656" y="479" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="14.5" font-weight="700" fill="#1f2328">文档站、博客与状态监控</text>
-<text x="656" y="495" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="12.5" fill="#59636e">Astro 文档 · Jekyll 博客 · 服务状态页</text>
+<text x="656" y="479" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="14.5" font-weight="700" fill="#1f2328">运维复盘、文档站、博客与状态监控</text>
+<text x="656" y="495" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="12.5" fill="#59636e">故障复盘 · Astro 文档 · Jekyll 博客 · 服务状态页</text>
 <rect x="40" y="542" width="548" height="404" rx="22" fill="#fff8eb" stroke="#d0d7de" stroke-width="2"/>
 <rect x="62" y="562" width="8" height="30" rx="4" fill="#b45309"/>
 <text x="82" y="584" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,sans-serif" font-size="20" font-weight="800" fill="#1f2328">算法、C++ 与底层实现</text>
